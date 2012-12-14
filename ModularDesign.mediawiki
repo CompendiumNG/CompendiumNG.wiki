@@ -1,0 +1,6 @@
+Proposed modules (incomplete)
+
+* data storage module (with technology specific implementations)
+* 
+
+

@@ -1,0 +1,11 @@
+Welcome to the Compendium wiki!
+
+* [[ProjectCompendium | About Compendium]]
+* [[Developing Compendium]]
+* [[ Roadmap| CompendiumRoadmap]]
+* [[ ModularDesign]]
+* [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
+
+* Go to original project site: http://compendium.open.ac.uk/institute
+
+
