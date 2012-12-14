@@ -1,4 +1,4 @@
-Welcome to the Compendium wiki!
+Welcome to the CompendiumNG wiki!
 
 * [[ProjectCompendium | About Compendium]]
 * [[Developing Compendium]]
@@ -6,6 +6,6 @@ Welcome to the Compendium wiki!
 * [[ ModularDesign]]
 * [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
 
-* Go to original project site: http://compendium.open.ac.uk/institute
+* Go to original project site: [[http://compendium.open.ac.uk/institute]]
 
 
