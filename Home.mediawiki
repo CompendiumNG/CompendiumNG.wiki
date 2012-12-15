@@ -1,12 +1,15 @@
-Welcome to the CompendiumNG wiki!
+# Welcome to the CompendiumNG wiki!
+
+## Intro
 
 * [[ProjectCompendium | About Compendium]]
 * [[Developing Compendium]]
-* [[ Roadmap| CompendiumRoadmap]]
-* [[ ModularDesign]]
-* [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
-* [[Milestones | development milestones ]]
+* [[Milestones| CompendiumRoadmap / milestones ]]
 
+## Developers
+
+* [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
+* [[DesignM4 | Design for milestone M4 - to be done ]]
 
 For further infomation 
 ... go to original project site: [[http://compendium.open.ac.uk/institute]]
