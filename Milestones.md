@@ -9,3 +9,5 @@
  * provide RCP (eclipse/netbeans/other?) based frontend
 * M5 - collaboration features
  * focus on collaboration features
+
+for more details about particular milestones see milestone issue (issues tagged PM) 
