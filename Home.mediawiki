@@ -5,6 +5,7 @@ Welcome to the CompendiumNG wiki!
 * [[ Roadmap| CompendiumRoadmap]]
 * [[ ModularDesign]]
 * [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
+* [[Milestones | development milestones ]]
 
 * Go to original project site: [[http://compendium.open.ac.uk/institute]]
 
