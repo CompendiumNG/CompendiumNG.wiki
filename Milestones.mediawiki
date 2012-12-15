@@ -10,5 +10,5 @@
 |-
 |M4 !! RCP frontend - provide RCP (eclipse/netbeans/other?) based frontend
 |-
-|M5, collaboration features - focus on collaboration features|-
+|M5 !! collaboration features - focus on collaboration features|-
 |}
