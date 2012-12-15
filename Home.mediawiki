@@ -1,12 +1,13 @@
+<<<<<<< HEAD
 = Welcome to the CompendiumNG wiki! =
 
 == Intro ==
-
 * [[ProjectCompendium | About Compendium]]
 * [[Developing Compendium]]
 * [[Milestones| CompendiumRoadmap / milestones ]]
 
 == Developers ==
+=======
 
 * [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
 * [[DesignM4 | Design for milestone M4 - to be done ]]
