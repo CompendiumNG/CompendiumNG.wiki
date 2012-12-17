@@ -14,7 +14,7 @@ As a community driven project we are continuously looking for people with great 
 * change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
 
-If you want to get started using git [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. 
+If you want to get started using git to work with the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. 
 
 ## Further details about the development:
 * If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
