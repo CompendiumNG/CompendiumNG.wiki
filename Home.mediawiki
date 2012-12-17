@@ -4,6 +4,7 @@
 * [[ProjectCompendium | About Compendium]]
 * [[Developing Compendium]]
 * [[Milestones| CompendiumRoadmap / milestones ]]
+* [[Compendium use examples]]
 
 == Developers ==
 * [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
