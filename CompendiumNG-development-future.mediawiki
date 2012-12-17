@@ -8,7 +8,7 @@
 |general refactoring for improving code quality and application usability 
 |-
 !M2
-|modular application - convert CompendiumNG into a modular application (probably osgi based) 
+|modular application - convert CompendiumNG into a [[Modular Design|modular]] application (probably osgi based) 
 |-
 !M3
 |rework of information storage (rework current information storage into InformationBase, provide old format import/export + other )
