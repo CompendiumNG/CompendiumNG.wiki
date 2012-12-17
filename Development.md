@@ -12,7 +12,7 @@ As a community driven project we are continuously looking for people with great 
 * copy `log4j.properties`, `target/Compendium-x.y.x-jar-with-dependencies` and `Compendium.sh` to that directory
 * run `Compendium.sh`
 
-### The [[Repository Rules]] will hepl you When you working with the cource code.
+### The [[Repository Rules]] will help you when working with the source code repositry.
 
 # Further details about the development:
 * [[Compendium NG development future]] - contains details about Milestones and Roadmap.
