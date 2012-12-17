@@ -1,0 +1,31 @@
+== Milestones ==
+
+{|
+|-
+! milestone!! description
+|-
+|M1
+|general refactoring for improving code quality and application usability 
+|-
+|M2
+|modular application - convert CompendiumNG into a modular application (probably osgi based) 
+|-
+|M3
+|rework of information storage (rework current information storage into InformationBase,  provide old format import/export + other )
+|-
+|M4
+|RCP frontend - provide RCP (eclipse/netbeans/other?) based frontend
+|-
+|M5
+|collaboration features - focus on collaboration features
+|-
+|}
+
+== Roadmap ==
+* version 3.0
+
+# fully mavenize the project
+# convert it to OSGi/eclipse/RCP application
+# fix some bugs and implement some features
+
+* version 4.0
