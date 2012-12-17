@@ -14,9 +14,10 @@ As a community driven project we are continuously looking for people with great 
 * change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
 
-### The [[Repository Rules]] will help you when working with the source code repositry.
+If you want to get started using git [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. 
 
 ## Further details about the development:
 * If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
+* The [[Repository Rules]] will help you when working with the source code repositry.
 * [[Compendium NG development future]] - contains details about Milestones and Roadmap.
 * [[Modular Design]]
