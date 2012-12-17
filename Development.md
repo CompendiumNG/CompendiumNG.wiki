@@ -19,5 +19,4 @@ If you want to get started using git to work with the source code [this article]
 ## Further details about the development:
 * If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
 * The [[Repository Rules]] will help you when working with the source code repositry.
-* [[Compendium NG development future]] - contains details about Milestones and Roadmap.
-* [[Modular Design]]
+* [[CompendiumNG development future]] - contains details about Milestones and Roadmap.
