@@ -1,7 +1,0 @@
-# version 3.0
-1.  fully mavenize the project
-2.  convert it to OSGi/eclipse/RCP application
-3.  fix some bugs and implement some features
-
-# version 4.0
- ?
