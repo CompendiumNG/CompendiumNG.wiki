@@ -9,7 +9,7 @@ As a community driven project we are continuously looking for people with great 
 * build the code: `mvn package` (this will also get all dependencies for you)
 
 ### Run the code (Linux)
-* make a directory i.e. `~/compendiumNG`
+* make a directory i.e. `~/compendiumBIN`
 * copy `log4j.properties`, `target/Compendium-x.y.x-jar-with-dependencies` and `Compendium.sh` to that directory
 * run `Compendium.sh`
 
