@@ -22,9 +22,11 @@
 |}
 
 == Roadmap ==
-* version 3.0
-## fully mavenize the project
-## convert it to OSGi/eclipse/RCP application
-## fix some bugs and implement some features
+; version 3.0
 
-* version 4.0
+# fully mavenize the project
+# convert it to OSGi/eclipse/RCP application
+# fix some bugs and implement some features
+
+; version 4.0
+no details available yet
