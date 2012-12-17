@@ -22,7 +22,7 @@
 |}
 
 == Roadmap ==
-; version 3.0
+; version 3.0: Next version
 
 # fully mavenize the project
 # convert it to OSGi/eclipse/RCP application
