@@ -5,7 +5,8 @@ As a community driven project we are continuously looking for people with great 
 
 ### Getting and building the source code
 * get the code: `git clone  https://github.com/CompendiumNG/CompendiumNG.git`
-* build the code: `mvn package`
+* switch into the Compendium NG directory
+* build the code: `mvn package` (this will also get all dependencies for you)
 
 ### Run the code (Linux)
 * make a directory i.e. `~/compendiumNG`
@@ -14,6 +15,7 @@ As a community driven project we are continuously looking for people with great 
 
 ### The [[Repository Rules]] will help you when working with the source code repositry.
 
-# Further details about the development:
+## Further details about the development:
+* If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
 * [[Compendium NG development future]] - contains details about Milestones and Roadmap.
 * [[Modular Design]]
