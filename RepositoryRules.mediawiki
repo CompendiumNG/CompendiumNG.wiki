@@ -1,6 +1,6 @@
-1. master is always the last/stable code
-2. M? are milestone branches and main development happens there
-3. bugfixes & features are developed in their own branch called issue-???
-4. closing an issue in the issue tracker should refer to commit in the M? branch where fix is merged
-3. M? branches are merged into the master after corresponding milestone is closed and stabilized
-4. when M? is closed then only bug-fixes are merged into tham M? branch. Features a moved to next milestone
+# master is always the last/stable code
+# M? are milestone branches and main development happens there
+# bugfixes & features are developed in their own branch called issue-???
+# closing an issue in the issue tracker should refer to commit in the M? branch where fix is merged
+# M? branches are merged into the master after corresponding milestone is closed and stabilized
+# when M? is closed then only bug-fixes are merged into tham M? branch. Features a moved to next milestone
