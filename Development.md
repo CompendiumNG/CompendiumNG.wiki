@@ -5,12 +5,13 @@ As a community driven project we are continuously looking for people with great 
 
 ### Getting and building the source code
 * get the code: `git clone  https://github.com/CompendiumNG/CompendiumNG.git`
-* switch into the Compendium NG directory
+* switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
 ### Run the code (Linux)
-* make a directory i.e. `~/compendiumBIN`
-* copy `log4j.properties`, `target/Compendium-x.y.x-jar-with-dependencies` and `Compendium.sh` to that directory
+* move to the CompendiumNG directory created by git (usually `~/CompendiumNG`)
+* execute the installer `./Install-linux.sh`
+* change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
 
 ### The [[Repository Rules]] will help you when working with the source code repositry.
