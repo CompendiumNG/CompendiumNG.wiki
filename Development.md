@@ -11,3 +11,14 @@ As a community driven project we are continuously looking for people with great 
 * make a directory i.e. `~/compendiumNG`
 * copy `log4j.properties`, `target/Compendium-x.y.x-jar-with-dependencies` and `Compendium.sh` to that directory
 * run `Compendium.sh`
+
+
+== Intro ==
+* [[Developing Compendium]]
+* [[Milestones| CompendiumRoadmap / milestones ]]
+* [[Compendium use examples]]
+
+== Developers ==
+* [[CompendiumSourceCodeDependencies | Compendium Source Code Dependencies ]]
+* [[DesignM4 | Design for milestone M4 - to be done ]]
+* [[RepositoryRules | source code repository rules ]]
