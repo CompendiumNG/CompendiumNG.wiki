@@ -16,7 +16,4 @@ everytime a change is done into the main branch of source code repository Compen
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
   - Milestone 1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
 
-
-master
-
 ### If you want to become involved please look at the [[Development]] section for more details.
