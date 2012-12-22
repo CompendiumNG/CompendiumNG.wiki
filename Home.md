@@ -12,7 +12,7 @@ everytime a change is done into the main branch of source code repository Compen
   - [[ snapshots | http://repository-compendium-ng.forge.cloudbees.com/snapshot ]] 
   - [[ releases | http://repository-compendium-ng.forge.cloudbees.com/snapshot ]]
 
-#### current status ####
+#### current status TravisCI ####
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
   - Milestone 1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
 
