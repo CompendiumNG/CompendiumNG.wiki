@@ -13,7 +13,7 @@ If you have the above packages installed you can download and build the code as 
 
 ### current status TravisCI 
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
-  - Milestone 1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
+  - M1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
 
 ### Run the code (Linux)
 * move to the CompendiumNG directory created by git (usually `~/CompendiumNG`)
