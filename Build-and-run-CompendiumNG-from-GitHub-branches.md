@@ -10,7 +10,7 @@ If you have the above packages installed you can download and build the code as 
 * switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
-### current status TravisCI 
+### Current status of branches (continuously updated through TravisCI)
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
   - M1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
 
