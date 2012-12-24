@@ -20,4 +20,4 @@ If you have the above packages installed you can download and build the code as 
 * change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
 
-## Any comments, suggestions, feedback and experience with the current build versions are always welcome.
+## Any comments, suggestions, feedback and experience with the current build versions are always welcome!
