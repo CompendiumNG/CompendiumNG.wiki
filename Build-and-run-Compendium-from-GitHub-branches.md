@@ -1,4 +1,4 @@
-You can continuously follow the latest developments of CompendiumNG by installing it directly from GiTHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
+You can continuously follow the latest developments of CompendiumNG by installing it directly from GitHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
 Before you can install CompendiumNG from GitHub you need to install the following software on your machine:
 * maven (preferable 3+)
