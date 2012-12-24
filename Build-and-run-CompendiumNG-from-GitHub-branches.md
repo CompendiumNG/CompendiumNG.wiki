@@ -1,10 +1,8 @@
 You can continuously follow the latest developments of CompendiumNG by installing it directly from GitHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
-Before you can install CompendiumNG from GitHub you need to install the following software on your machine:
+Before you can install CompendiumNG from GitHub you need to install the following software on your machine. If you are running Linux these may already be installed or generally should be available through your package manager:
 * maven (preferable 3+)
 * git
-
-If you are running Linux these may already be installed or generally should be available through your package manager.
 
 ### Getting and building the source
 If you have the above packages installed you can download and build the code as follows. Please note that you have to preplace XXX with the branch you want to test. For a summary of the different branches and their build status see 'current status in TravisCI' below.
