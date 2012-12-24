@@ -1,6 +1,6 @@
 You can continuously follow the latest developments of CompendiumNG by installing it directly from GiTHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
-Before you can installing CompendiumNG from GitHub you need to install the following on your machine:
+Before you can install CompendiumNG from GitHub you need to install the following software on your machine:
 * maven (preferable 3+)
 * git
 If you are running Linux these may already be installed or generally should be available through your package manager.
@@ -11,14 +11,14 @@ If you have the above packages installed you can download and build the code as 
 * switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
+### current status TravisCI 
+  - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
+  - Milestone 1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
+
 ### Run the code (Linux)
 * move to the CompendiumNG directory created by git (usually `~/CompendiumNG`)
 * execute the installer `./Install-linux.sh`
 * change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
-
-### current status TravisCI 
-  - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
-  - Milestone 1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
 
 ## Any comments, suggestions, feedback and experience with the current build versions are always welcome.
