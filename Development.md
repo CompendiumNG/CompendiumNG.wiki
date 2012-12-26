@@ -5,7 +5,7 @@ As a community driven project we are continuously looking for people with great 
 * get the code through git: `git clone  https://github.com/CompendiumNG/CompendiumNG.git`
 
 If you are new to git and if you and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. Also, the [[repository rules]] will help you when working with the source code repositry.
-For further instructions on how to build and install the code from GitHub also see: [[Build and run CompendiumNG from GitHub branches]]
+For further instructions on how to build and install the code from GitHub also see: [[Download, build and run CompendiumNG from GitHub]]
 
 ## Further details about the development:
 * If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
