@@ -10,7 +10,7 @@ Compendium was originally developed as a project by the OpenUniversity. In 2009 
 
 everytime a change is done into the main branch of source code repository CompendiumNG is rebuilt via [[ CloudBees CI service | http://www.cloudbees.com ]] and succesfull result is published here for download:
   - [[ snapshots | http://repository-compendium-ng.forge.cloudbees.com/snapshot ]] 
-  - [[ releases | http://repository-compendium-ng.forge.cloudbees.com/snapshot ]]
+  - [[ releases | http://repository-compendium-ng.forge.cloudbees.com/release ]]
 
 #### current status TravisCI ####
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
