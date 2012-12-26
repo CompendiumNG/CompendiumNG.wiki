@@ -10,4 +10,4 @@ In addion, to learn on how to build and install the code from GitHub see: [[Buil
 
 ## Further details about the development:
 * If you are interested in the development of Compendium please join the [developer mailinglist] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium.
-* See also [[CompendiumNG development future]] for details about planned Milestones and Roadmap.
+* See also [[CompendiumNG development future]] for details about planned milestones and our roadmap.
