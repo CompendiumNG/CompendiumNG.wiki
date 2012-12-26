@@ -10,10 +10,10 @@ If you have the above packages installed you can download and build the code as 
 * switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
-### Current status of branches (continuously updated through TravisCI)
+### Current status of branches (continuously updated through TravisCI and Cloudbees)
   - master: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=master)](https://travis-ci.org/CompendiumNG/CompendiumNG)
   - M1: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?branch=M1)](https://travis-ci.org/CompendiumNG/CompendiumNG)
-
+  - Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/badge/icon)](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/)
 ### Run the code (Linux)
 * move to the CompendiumNG directory created by git (usually `~/CompendiumNG`)
 * execute the installer `./Install-linux.sh`
