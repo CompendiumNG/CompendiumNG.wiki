@@ -3,4 +3,4 @@
 
 ### Alternatively:
 #### a) You can download and build the latest source code of the current development version of CompendiumNG by following our instructions on the [[build and run CompendiumNG from GitHub branches]] page.
-#### b) You can grab a ready build installer of a recent version of the code tby [[Downloading CompendiumNG builds via Cloudbees]].
+#### b) You can grab a ready build installer of a recent version of the code by [[Downloading CompendiumNG builds via Cloudbees]].
