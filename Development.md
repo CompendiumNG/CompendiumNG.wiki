@@ -1,7 +1,7 @@
 As a community driven project we are continuously looking for people with great spirit and vision to support us in our efforts. To become involved you will need the following:
-* [maven](http://maven.apache.org/download.html) (preferable 3+)
-* eclipse (java edition or SDK should be fine)
-* [git](http://git-scm.com/downloads)
+* install [maven](http://maven.apache.org/download.html) (preferable 3+)
+* install eclipse (java edition or SDK should be fine)
+* install [git](http://git-scm.com/downloads)
 ### Getting the source code
 * get the code through git: `git clone  https://github.com/CompendiumNG/CompendiumNG.git`
 
