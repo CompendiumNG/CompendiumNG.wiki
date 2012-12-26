@@ -1,6 +1,6 @@
 You can continuously follow the latest developments of CompendiumNG by installing it directly from GitHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
-Before you can install CompendiumNG from GitHub you need to install the following software on your machine. If you are running Linux these may already be installed or generally should be available through your package manager. For Windows the installers and instructions simply follow these links:
+Before you can install CompendiumNG from GitHub you need to install the following software on your machine. To download and for instructions on them simply follow these links. If you are running Linux these may already be installed or generally should be available through your package manager:
 * [maven](http://maven.apache.org/download.html) (preferable 3+)
 * [git](http://git-scm.com/downloads)
 
