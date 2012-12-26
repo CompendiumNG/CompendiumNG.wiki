@@ -3,4 +3,4 @@
 
 ### <br>However, we welcome you to test our recent development version! So alternatively you can: 
 #### a) download and build the source code of the current development version of CompendiumNG by following our instructions on the [[download, build and run CompendiumNG from GitHub]] page.
-#### b) --not yet not possible-- grab a ready build installer of a recent version of the code, [download CompendiumNG builds via Cloudbees]. 
+#### b) -not yet not possible- grab a ready build installer of a recent version of the code, [download CompendiumNG builds via Cloudbees]. 
