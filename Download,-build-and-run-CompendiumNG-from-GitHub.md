@@ -25,4 +25,5 @@ TravisCI: [![Build Status](https://travis-ci.org/CompendiumNG/CompendiumNG.png?b
 * change to the Compendium directory: `~/Compendium`
 * run `Compendium.sh`
 
-### Any comments, suggestions, feedback and experience with the current build versions are always welcome! Simply email us through the Compendium [developer mailing list] (http://tech.groups.yahoo.com/group/compendium_dev/) or created an entry using the [issue tracking system](https://github.com/CompendiumNG/CompendiumNG/issues).
+### Any comments, suggestions, feedback and experience with the current build versions are always welcome!
+Simply email us through the Compendium [developer mailing list] (http://tech.groups.yahoo.com/group/compendium_dev/) or created an entry using the [issue tracking system](https://github.com/CompendiumNG/CompendiumNG/issues).
