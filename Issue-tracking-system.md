@@ -30,6 +30,7 @@ Issues related to milestones.
 #### purple labels
 Further specification of issues.
 * [OS specific issue] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=OS+specific+issue&page=1&sort=created&state=open) - Issues that either emerge only on some OS or that require OS specific treatment or testing in order to address them.
+* [data storage] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Data+storage&page=1&sort=created&state=open) - Issues related to the way data is stored by Compendium.
 
 #### gray labeles
 Gray labeles are marking are in addition to colour labels indicating the status of different issues:
