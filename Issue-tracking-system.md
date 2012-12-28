@@ -23,6 +23,10 @@ Issues that need our attention but that are not time critical to address.
 * [enhancements] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=enhancement&milestone=&page=1&sort=created&state=open) - Label marking enhancements of Compendiums capabilities.
 * [ideas and suggestions] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=ideas+and+suggestions&milestone=&page=1&sort=created&state=open) - Label for issues containing ideas and suggestions for improving Compendium, such as feature requests.
 
+#### turquise labels
+Issues related to milestones.
+* [PM] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=PM&page=1&sort=created&state=open) - Issue that is marked for completion as part of the next project milestone.
+
 #### gray labeles
 Gray labeles are marking are in addition to colour labels indicating the status of different issues:
 * [duplicate] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=duplicate&milestone=&page=1&sort=created&state=open) - An issue that was reported before. Genearlly such an issue will contain a reference to the original issue and will then be close. So usually these would only be found in the closed issues section.
