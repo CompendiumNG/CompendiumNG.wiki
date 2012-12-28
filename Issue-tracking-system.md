@@ -11,7 +11,7 @@ Are generally marking issues of high importance.
 
 #### orange labels
 Issues that are of importance, this genearlly includes bugs.
-* [bugs] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=legal%2Cbug&page=1&sort=created&state=open#rename) - Marks all issues related to unexpected or faulty behaviour of Compendium.
+* [bugs] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=bug&page=1&sort=created&state=open#rename) - Marks all issues related to unexpected or faulty behaviour of Compendium.
 * [legal] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=legal&page=1&sort=created&state=open) - Issues related to the license of the source code.
 
 #### yellow labels
