@@ -27,6 +27,10 @@ Issues that need our attention but that are not time critical to address.
 Issues related to milestones.
 * [PM] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=PM&page=1&sort=created&state=open) - Issue that is marked for completion as part of the next project milestone.
 
+#### purple labels
+Further specification of issues.
+* [OS specific issue] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=OS+specific+issue&page=1&sort=created&state=open) - Issues that either emerge only on some OS or that require OS specific treatment or testing in order to address them.
+
 #### gray labeles
 Gray labeles are marking are in addition to colour labels indicating the status of different issues:
 * [duplicate] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=duplicate&milestone=&page=1&sort=created&state=open) - An issue that was reported before. Genearlly such an issue will contain a reference to the original issue and will then be close. So usually these would only be found in the closed issues section.
