@@ -7,7 +7,7 @@ We are using different labels to group issues into different categories. Further
 
 #### red labels
 Are generally marking issues of high importance.
-* [important / critical] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=important+%2F+critical&page=1&sort=created&state=open) - Marks issues that are of first priority on our to-do list such as critical of major bugs
+* [important / critical] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=important+%2F+critical&page=1&sort=created&state=open) - Marks issues that are of first priority on our to-do list such as critical or major bugs
 
 #### orange labels
 Issues that are of importance, this genearlly includes bugs.
@@ -25,6 +25,6 @@ Issues that need our attention but that are not time critical to address.
 
 #### gray labeles
 Gray labeles are marking are in addition to colour labels indicating the status of different issues:
-* 
-
-Issues that do not need to be addressed. Usually these would only be found in the closed issues section.
+* [duplicate] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=duplicate&milestone=&page=1&sort=created&state=open) - An issue that was reported before. Genearlly such an issue will contain a reference to the original issue and will then be close. So usually these would only be found in the closed issues section.
+* [imported from bugzilla] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=imported+from+bugzilla&milestone=&page=1&sort=created&state=open) - Issues that were imported from the old bug tracking systems (bugzilla) used by the Compendium Institute. Up to 2012 issues were reported there.
+* [wontfix / invalid] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=wontfix+%2F+invalid&milestone=&page=1&sort=created&state=open) - Issues that do not need to be addressed. Usually these would only be found in the closed issues section.
