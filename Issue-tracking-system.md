@@ -13,9 +13,6 @@ Are generally marking issues of high importance.
 Issues that are of importance, this genearlly includes bugs.
 * [bugs] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=bug&page=1&sort=created&state=open#rename) - Marks all issues related to unexpected or faulty behaviour of Compendium.
 * [legal] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=legal&page=1&sort=created&state=open) - Issues related to the license of the source code.
-
-#### yellow labels
-* [ui] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=ui&milestone=&page=1&sort=created&state=open) - Issues related to the user interface.
 * [usability] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=usability&milestone=&page=1&sort=created&state=open) - Issues realated to the usability of Compendium.
 
 #### green labels
@@ -24,13 +21,14 @@ Issues that need our attention but that are not time critical to address.
 * [ideas and suggestions] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=ideas+and+suggestions&milestone=&page=1&sort=created&state=open) - Label for issues containing ideas and suggestions for improving Compendium, such as feature requests.
 
 #### turquise labels
-Issues related to milestones.
-* [PM] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=PM&page=1&sort=created&state=open) - Issue that is marked for completion as part of the next project milestone.
+Issues related to the project organization.
+* [ProjectManagement] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=ProjectManagement&page=1&sort=created&state=open) - Issue related to the management and organization of the development of CompendiumNG.
 
 #### purple labels
 Further specification of issues.
-* [OS specific issue] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=OS+specific+issue&page=1&sort=created&state=open) - Issues that either emerge only on some OS or that require OS specific treatment or testing in order to address them.
-* [data storage] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Data+storage&page=1&sort=created&state=open) - Issues related to the way data is stored by Compendium.
+* [ui] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=ui&milestone=&page=1&sort=created&state=open) - Issues related to the user interface.
+* [Platform specific issue] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Platform+specific+issue&page=1&sort=created&state=open) - Issues that either emerge only on some OS or that require OS specific treatment or testing in order to address them.
+* [Data storage] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Data+storage&page=1&sort=created&state=open) - Issues related to the way data is stored by Compendium.
 
 #### gray labeles
 Gray labeles are marking are in addition to colour labels indicating the status of different issues:
