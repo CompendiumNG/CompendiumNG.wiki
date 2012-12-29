@@ -19,7 +19,7 @@ Describe the general category of an issue:
 * [Project Management] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Project+Management&milestone=&page=1&sort=created&state=open) - Issue related to the management and organization of the development of CompendiumNG.
 * [Usability] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Usability&milestone=&page=1&sort=created&state=open) - Issues realated to the usability of Compendium.
 
-#### purple labels
+#### dark blue labels
 Further specification of issues.
 * [data storage] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=data+storage&milestone=&page=1&sort=created&state=open) - Issues related to the way data is stored by Compendium.
 * [platform specific] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=platform+specific&milestone=&page=1&sort=created&state=open) - Issues that either emerge only on some OS or runtime environment(s). Of issues that require OS / runtime specific treatment or testing in order to address them.
