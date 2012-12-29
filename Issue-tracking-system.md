@@ -6,7 +6,7 @@ The issue tracking system provides a central repository of ideas, features sugge
 We are using different labels to group issues into different categories. Furthermore, to better keep track of these issues we are using colour codes to group them:
 
 #### red, orange and green labels
-Are generally marking the importance of issues
+Are generally marking the importance of issues:
 * RED - [critical] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=critical&milestone=&page=1&sort=created&state=open) - Marks issues that are of first priority on our to-do list such as critical or major bugs.
 * ORANGE - [important] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=important&milestone=&page=1&sort=created&state=open) - Issues that are high on our to do list, such as usability problems or bugs.
 * GREEN - [minor] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=minor&milestone=&page=1&sort=created&state=open) - Issues that are not time critical to fix. This may include many great ideas which we may not have yet the resources to work on.
