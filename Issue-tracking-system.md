@@ -5,19 +5,17 @@ The issue tracking system provides a central repository of ideas, features sugge
 ### Labels
 We are using different labels to group issues into different categories. Furthermore, to better keep track of these issues we are using colour codes to group them:
 
-#### red, orange and green labels
+#### red, orange and yellow labels
 Are generally marking the importance of issues:
 * RED - [critical] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=critical&milestone=&page=1&sort=created&state=open) - Marks issues that are of first priority on our to-do list such as critical or major bugs.
-* ORANGE - [important] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=important&milestone=&page=1&sort=created&state=open) - Issues that are high on our to do list, such as usability problems or bugs.
-* GREEN - [minor] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=minor&milestone=&page=1&sort=created&state=open) - Issues that are not time critical to fix. This may include many great ideas which we may not have yet the resources to work on.
+* ORANGE - [normal] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=normal&milestone=&page=1&sort=created&state=open) - Issues that are currently on our to do list, such as usability problems or bugs.
+* YELLOW - [minor] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=minor&milestone=&page=1&sort=created&state=open) - Issues that are not time critical to fix. This may include many great ideas which we may not have yet the resources to work on.
 
 #### turquise labels
-Describe the general category of an issue:
+Describe the general type of an issue:
 * [Bug] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Bug&milestone=&page=1&sort=created&state=open) - Marks all issues related to unexpected or faulty behaviour of Compendium.
-* [Enhancement & Suggestions] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Enhancement+%26+Suggestions&milestone=&page=1&sort=created&state=open) - Label marking enhancements of Compendiums capabilities, such as ideas and suggestions for improving Compendium, such as feature requests.
-* [Legal] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Legal&milestone=&page=1&sort=created&state=open) - Issues related to the license of the source code.
-* [Project Management] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Project+Management&milestone=&page=1&sort=created&state=open) - Issue related to the management and organization of the development of CompendiumNG.
-* [Usability] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Usability&milestone=&page=1&sort=created&state=open) - Issues realated to the usability of Compendium.
+* [Feature] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Enhancement+%26+Suggestions&milestone=&page=1&sort=created&state=open) - Label marking enhancements of CompendiumsNG's capabilities, such as ideas and suggestions for improving Compendium and feature requests.
+* [Other] () - Other issues not falling under 'bug' or 'feature, such as tasks related to project management, licensing of source code, etc.
 
 #### dark blue labels
 Further specification of issues.
