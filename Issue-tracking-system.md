@@ -11,7 +11,7 @@ Are generally marking the importance level of issues:
 * ORANGE - [General] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Level%3A+General&page=1&sort=created&state=open) - Issues that are currently on our to do list, such as usability problems or bugs.
 * YELLOW - [Minor] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Level%3A+Minor&page=1&sort=created&state=open) - Issues that are not time critical to fix. This may include many great ideas which we may not have yet the resources to work on. The importance level of these issues may be re-evaluated as part of planning our work on a new milestone.
 
-#### Blueish labels
+#### Blue-ish labels
 Describe the general type of an issue:
 * [Bug] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Type%3A+Bug&page=1&sort=created&state=open) - Marks all issues related to unexpected or faulty behaviour of Compendium.
 * [Feature] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=Type%3A+Feature&page=1&sort=created&state=open) - Label marking enhancements of CompendiumsNG's capabilities, such as ideas and suggestions for improving Compendium and feature requests.
