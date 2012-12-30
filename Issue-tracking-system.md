@@ -30,4 +30,4 @@ Gray labeles are marking are in addition to colour labels indicating the flow st
 
 #### White labels
 Labels that are currently in use, but which will be faced out in the future.
-* [imported from bugzilla] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=imported+from+bugzilla&milestone=&page=1&sort=created&state=open) - Issues that were imported from the old bug tracking systems (bugzilla) used by the Compendium Institute. Up to 2012 issues were reported there.
+* [imported] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=imported&milestone=&page=1&sort=created&state=open) - Issues that were imported from the old bug tracking systems (bugzilla) used by the Compendium Institute. Before 2013 issues were reported there.
