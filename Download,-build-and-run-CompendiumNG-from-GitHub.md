@@ -23,7 +23,7 @@ Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendiu
 
 # Staying up to date
 To refresh your code with the latest version simply:
-* Change to your CompendiumNG git folder
+* Change to your CompendiumNG folder previously created by git (see step I)
 * Get the latest code changes: `git pull origin XXX` _(Currently XXX would be M1)_
 * Build the code: `mvn package` (this will also get all dependencies for you)
 * Now you are ready to install the and run the latest version (see step II)
