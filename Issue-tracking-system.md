@@ -27,7 +27,3 @@ Gray labeles are marking are in addition to colour labels indicating the flow st
 * [flow: superseded] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=flow%3A+superseded&page=1&sort=created&state=open) - This issue was closed because it is superseeded by different new issues. Generally this meansthat one issue was referring to multiple bugs or features. The numbers (#) of the new issues superseeding an issue should be indicated in the last comment of the issue that is superseded.
 * [flow: duplicate] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=flow%3A+duplicate&page=1&sort=created&state=open) - An issue that was reported before. Genearlly such an issue will contain a reference to the original issue and will then be close. So usually these would only be found in the closed issues section.
 * [flow: wontfix / invalid] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=flow%3A+wontfix+%2F+invalid&page=1&sort=created&state=open) - Issues that do not need to be addressed. Usually these would only be found in the closed issues section.
-
-#### White labels
-Labels that are currently in use, but which will be faced out in the future.
-* [imported] (https://github.com/CompendiumNG/CompendiumNG/issues?labels=imported&milestone=&page=1&sort=created&state=open) - Issues that were imported from the old bug tracking systems (bugzilla) used by the Compendium Institute. Before 2013 issues were reported there.
