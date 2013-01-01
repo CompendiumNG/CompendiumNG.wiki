@@ -5,14 +5,14 @@ Before you can install CompendiumNG from GitHub you need to install the followin
 * [git](http://git-scm.com/downloads)
 
 # I. Getting and building the source
-If you have the above packages installed you can download and build the code as follows. Please note that you have to preplace 'XXX' with the branch you want to test. For instance if you want to build and test the main branch replace 'XXX' with 'master. For a summary of the different branches and their build status see 'Current status of branches' below.
+If you have the above packages installed you can download and build the code as follows. Please note that you have to preplace 'XXX' with the branch you want to test. For instance if you want to build and test the main branch replace 'XXX' with 'master. For a summary of the code stability of the current development branch (M1) see 'Current status of branch' below.
 * get the code: `git clone -branch=XXX https://github.com/CompendiumNG/CompendiumNG.git`
 * switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
-### Current status of branches (continuously updated through Cloudbees)
+### Current status of development branch (continuously updated through Cloudbees)
 
-Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/badge/icon)](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/)
+M1 status on Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/badge/icon)](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/)
 
 # II. Install and run the code
 ### Linux
@@ -22,11 +22,10 @@ Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendiu
 * run `Compendium.sh`
 
 # Staying up to date
+### Linux
 To refresh your code with the latest version simply:
-* Change to your CompendiumNG folder previously created by git (see I. above)
-* Get the latest code changes: `git pull origin XXX` _(Currently XXX would be M1)_
-* Build the code: `mvn package` (this will also get all dependencies for you)
-* Now you are ready to install the and run the latest version (see II. above)
+* change to your CompendiumNG folder previously created by git (see I. above)
+* run `./Update_install_Linux.sh`
 
 ### Any comments, suggestions, feedback and experience with the current build versions are always welcome!
 Simply email us through the Compendium [developer mailing list] (http://tech.groups.yahoo.com/group/compendium_dev/) or created an entry using the [[issue tracking system]].
