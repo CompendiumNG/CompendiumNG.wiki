@@ -1,11 +1,11 @@
 As a community driven project we are continuously looking for people with great spirit and vision to support us in our efforts!
 
 # Prerequisites
-To become involved you will need the following:
+To become involved you will need the following. Please note that you have to preplace 'XXX' with the branch you want to work on (e.g. M1 for development branch of the first milestone):
 * install [maven](http://maven.apache.org/download.html) (preferable 3+)
 * install [eclipse](http://www.eclipse.org/downloads) (java edition or SDK should be fine)
 * install [git](http://git-scm.com/downloads)
-* get the code through git: `git clone  https://github.com/CompendiumNG/CompendiumNG.git`
+* get the code through git: `git clone -branch=XXX https://github.com/CompendiumNG/CompendiumNG.git` 
 
 **Note:** If you are new to git and if you and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
 
@@ -15,3 +15,9 @@ You managed to pull the latest code version from GitHub and want to start workin
 * Have a look at the [[repository rules]] in order to understand how we organize commits to the source code repositry.
 * Become familiar with the [[CompendiumNG development future]] to learn about our plans for the near and mid term future of CompendiumNG.
 * And of course become familiar with the way how we are using the [[issue tracking system]] and pick an open problem to get started.
+
+# Pushing your changes back to GitHub:
+You pulled the code from GitHub, fixed a bug and want to push your changes back? Do the following if you are a memeber of CompendiumNG development team. _(Please note 'XXX' refers to the branch you are working with)_:
+* Register your local copy of the code (necessary only the first time): `git remote set-url origin git@github.com:CompendiumNG/CompendiumNG.git`
+* Prepare a summary of your change: `git commit -m 'Provide a summary of what you did and why, if applicable refer to an issue #'`
+* Contribute your changes back to the GitHub branch: `git push origin XXX`
