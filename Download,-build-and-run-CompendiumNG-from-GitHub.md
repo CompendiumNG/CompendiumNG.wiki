@@ -23,7 +23,7 @@ M1 status on Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/
 
 # Staying up to date
 ### Linux
-To refresh your code with the latest version simply:
+To refresh your code with the latest version simply do the following. But beware **this is for testing purposes only! It will delete any current data**:
 * change to your CompendiumNG folder previously created by git (see I. above)
 * run `./Update_install_Linux.sh`
 
