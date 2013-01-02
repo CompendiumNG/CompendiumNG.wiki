@@ -18,6 +18,6 @@ You managed to pull the latest code version from GitHub and want to start workin
 
 # Pushing your changes back to GitHub:
 You pulled the code from GitHub, fixed a bug and want to push your changes back? Do the following if you are a memeber of CompendiumNG development team. _(Please note 'XXX' refers to the branch you are working with)_:
-* Register your local copy of the code (necessary only the first time): `git remote set-url origin git@github.com:CompendiumNG/CompendiumNG.git`
-* Prepare a summary of your change: `git commit -m 'Provide a summary of what you did and why, if applicable refer to an issue #'`
+* Register your local copy of the code (necessary only the first time after cloning): `git remote set-url origin git@github.com:CompendiumNG/CompendiumNG.git`
+* Prepare a summary of your change: `git commit -a -m 'Provide a summary of what you did and why, if applicable refer to an issue #'`
 * Contribute your changes back to the GitHub branch: `git push origin XXX`
