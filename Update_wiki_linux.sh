@@ -13,11 +13,14 @@ pause 'Press [Enter] key to continue...';
 git pull git@github.com:CompendiumNG/CompendiumNG.wiki.git
 echo "pull completed"
 echo " "
+echo "*******************************"
 echo "You can now work on the wiki"
 echo "-Add new pages using:"
 echo "git add XXX   'xxx' referring to the fil you added"
+echo " "
 echo "-Prepare your changes for commiting to GitHub using:"
 echo "git commit -a -m 'description of what you did'"
+echo "*******************************"
 echo " "
 echo "2. pushing local changes back to GitHub"
 echo "if you want to proceed press enter otherwise Ctrl-C ";
