@@ -29,5 +29,5 @@ To refresh your code with the latest version simply do the following. But beware
 * change to your CompendiumNG folder previously created by git (see I. above)
 * run `./Update_install_Linux.sh`
 
-### Any comments, suggestions, feedback and experience with the current build versions are always welcome!
+### Any comments, suggestions, feedback and experience with the current build version are always welcome!
 Simply email us through the Compendium [developer mailing list] (http://tech.groups.yahoo.com/group/compendium_dev/) or created an entry using the [[issue tracking system]].
