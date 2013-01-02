@@ -5,7 +5,7 @@ To become involved you will need the following. Please note that you have to pre
 * install [maven](http://maven.apache.org/download.html) (preferable 3+)
 * install [eclipse](http://www.eclipse.org/downloads) (java edition or SDK should be fine)
 * install [git](http://git-scm.com/downloads)
-* get the code through git: `git clone -branch=XXX https://github.com/CompendiumNG/CompendiumNG.git` 
+* get the code through git: `git clone -b XXX https://github.com/CompendiumNG/CompendiumNG.git` 
 
 **Note:** If you are new to git and if you and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
 
