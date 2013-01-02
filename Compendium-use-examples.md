@@ -39,8 +39,7 @@ Compendium can also be used as a tool for research. So far we have reports of Co
 
 ### Furter external links
 * [A short introduction in using Compendium for research for data analysis and literature reviews](http://knowledgeart.blogspot.com.au/2011/02/using-compendium-for-research.html)
-http://compendium.open.ac.uk/institute/community/showcase.htm#LitReview
-* [A technical report by the KMI on using Compendium for Doctoral Research](http://kmi.open.ac.uk/publications/techreport/kmi-05-08)
+* [A technical report by the KMI on using Compendium for Doctoral Research] (http://kmi.open.ac.uk/publications/techreport/kmi-05-08)
 
 * Look at the CompendiumInstitute [Community Showcase](http://compendium.open.ac.uk/institute/community/showcase.htm) websites for further examples.
 
