@@ -1,9 +1,38 @@
-# Compendium Use Examples
+Compendium is extremely flexible in terms of what you can do with it. Basically any content that can be meaningfully described using graphs with nodes and links can be managed, modeled and updated using Compendium. Below you you can find a list of different popular current use scenarios of Compendium. In future we will make it even easier to genereate new ways of using CompendiumNG for differen purposes and shareing these means with others. 
 
-You can find some examples of use scenarios of the current working version of Compendium here:
+# Issue mapping (critical assessment of complex issues)
+The aim of issue mapping is to provide a means of critically engaging with complex issues. Using Compendium it is easy to create maps identifying different aspects associated with an issue and to engage in critical assessment of these aspects. In particular, Compendium's ability to include futher maps and to model circular references provide a means for engage with compex issues. In this context the issue based information system (IBIS) methodology supported by Compendium is of particular interest.
 
-* [Issue Mappig (IBIS)](http://www.cognexus.org/issue_mapping_faqs.htm)
-* [Concept Mapping with Compendium 1](http://rjh.goingeast.ca/2011/03/15/concept-mapping-with-compendium/)
-* [Concept Mapping with Compendium 2](http://cain.blogspot.com.au/2011/10/concept-mapping-with-compendium.html)
+### Furter external links
+* [Issue mappig with Compendium using IBIS](http://www.cognexus.org/issue_mapping_faqs.htm)
+
+# Dialogue mapping (collective sensemaking)
+The focus of dialogue mapping is on discussion group facilitation. In contrast to issue mapping, the focus is on the discursive process of engaging in a dialogue on an issue. The purpose is to converge in shared understanding among the members of a group in terms of what is the case and what should be done. For this different ideas and solutions are collected and potentially judged against each other collecting pro and contra arguments. In this context the issue based information system (IBIS) methodology supported by Compendium is of particular interest. Also the ability of Compendium to generate word outlines of maps and web exports can facilitate the exchange of the result of dialogue mapping.
+
+### Furter external links
+* [Dialogue mappig with Compendium using IBIS](http://www.cognexus.org/id41.htm)
+
+# Indexing of meetings (meeting minutes)
+Compendium can also be use to capture the content of meetings while they are conducted. The flexible interface of compendium thus provides an alternative to more traditional means of creating minutes of a meeting. In particular the ability to link different statements in Compendium enables the creation of a visual depiction of the content of a meeting on the fly. Thus it is clearly visible what issues were raised and what responses were made to it. Compendiums ability to generate word outlines then enables effective circulation of these minutes. 
+
+# Mind mapping and concept mapping
+Compendium has several advantages over other mind mapping software: 
+* There is no limit to the complexity of your maps, maps can contain further maps or maps can referre to themselves;
+* You are not forced into a hierarchical mapping structure as Compendium supports circular referrences;
+* You can store extended amounts of text in a node;
+* You can use different link types and labels for your links;
+* It allows to quickl re-arrange different items of a mind map; 
+* You can have issues hanging without a direct connection to others;
+* You can add links or documents by simply dragging and dropping them into your maps;
+
+### Furter external links
+* [Disussion of using Compendium for concept mapping and writing papers](http://rjh.goingeast.ca/2011/03/15/concept-mapping-with-compendium/)
+* [Concept mapping with Compendium 2](http://cain.blogspot.com.au/2011/10/concept-mapping-with-compendium.html)
+
+# Personal knowledge base
+The richness and complexity enabled by compendium mind maps actually allow Compendium to be uses as [personal knowledge base] (http://en.wikipedia.org/wiki/Personal_knowledge_base). Compendium's ability to link unstructured information enables the creation of personal subjective structures on a body of knowledge. Furthermore, Compendium allows to link or include a wide range of documents through easy drag and drop, such as images, videos, links, word files and many more. Compendium can thus be used to collect and organize a wide range of materials in a personalized way. Moreover, being a Java application Compendium can be stored on a cloud service enabling access to your personal knowledge base from multiple computers running under different operating systems (Windows, Linux, Mac).
+
+# Further usages
+There a numberous other way for using Compendium. Some of which are listed here:
 * [Using Compendium for Research](http://knowledgeart.blogspot.com.au/2011/02/using-compendium-for-research.html)
-* Further examples can be found on the CompendiumInstitute [Community Showcase](http://compendium.open.ac.uk/institute/community/showcase.htm) websites.
+* Look at the CompendiumInstitute [Community Showcase](http://compendium.open.ac.uk/institute/community/showcase.htm) websites for further examples.
