@@ -1,7 +1,7 @@
 Compendium is extremely flexible in terms of what you can do with it. Basically any content that can be meaningfully described using graphs with nodes and links can be managed, modeled and updated using Compendium. Below you you can find a list of different popular current use scenarios of Compendium. In future we will make it even easier to genereate new ways of using CompendiumNG for differen purposes and shareing these means with others. 
 
 # Issue mapping (critical assessment of complex issues)
-The aim of issue mapping is to provide a means of critically engaging with complex issues. Using Compendium it is easy to create maps identifying different aspects associated with an issue and to engage in critical assessment of these aspects. In particular, Compendium's ability to include futher maps and to model circular references provide a means for engage with compex issues. In this context the issue based information system (IBIS) methodology supported by Compendium is of particular interest.
+The aim of issue mapping is to provide a means of critically engaging with complex issues. Using Compendium it is easy to create maps identifying different aspects associated with an issue and to engage in critical assessment of these aspects. In particular, Compendium's ability to include futher maps and to model circular references provide a means for engage with compex issues. Copmendium is thus a tool for engaging in _wicked problems_ that is problems that do not have a simple linear solution.In this context the issue based information system (IBIS) methodology supported by Compendium is of particular interest.
 
 ### Furter external links
 * [Issue mappig with Compendium using IBIS](http://www.cognexus.org/issue_mapping_faqs.htm)
