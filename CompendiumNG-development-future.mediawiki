@@ -5,7 +5,7 @@
 ! Milestone!! Description of main development focus of milestone
 |-
 !M1
-|general refactoring for improving code quality and application usability 
+|general refactoring for improving code quality and application usability (for our progress see the current [[list of changes in M1]])
 |-
 !M2
 |modular application - convert CompendiumNG into a [[Modular Design|modular]] application (probably osgi based) 
