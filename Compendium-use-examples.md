@@ -22,6 +22,9 @@ The focus of dialogue mapping is on discussion group facilitation. In contrast t
 ## Indexing of meetings (meeting minutes)
 Compendium can also be use to capture the content of meetings while they are conducted. The flexible interface of compendium thus provides an alternative to more traditional means of creating minutes of a meeting. In particular the ability to link different statements in Compendium enables the creation of a visual depiction of the content of a meeting on the fly. Thus it is clearly visible what issues were raised and what responses were made to it. Compendiums ability to generate word outlines then enables effective circulation of these minutes. 
 
+### Furter external links
+* You can look here at an example of [meeting minutes](http://www.cognexus.org/Compendium_Futures/User_Functionality_Webmap/C_User_Functionality_Home.html). (If you look at the screencast there you can even see how KCBY is taking the minutes while the meeting progresses.)
+
 ## Mind mapping and concept mapping
 Compendium has several advantages over other mind mapping or concept mapping software: 
 * There is no limit to the complexity of your maps (e.g.maps can contain further maps or maps can referre to themselves);
