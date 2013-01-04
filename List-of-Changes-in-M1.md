@@ -10,6 +10,7 @@ This page collects changes made to CompendiumNG as part of the M1 development. I
 * **Support of continuous integration (CI)** - After reviewing different [CI solutions](https://github.com/CompendiumNG/CompendiumNG/issues/34) CompendiumNG development in now making use of Cloudbees for improved agile development support. It also allows us to provide an up to date build status of the development branch of CompendiumNG.
 * **Improved logging and testing** - CompendiumNG no longer relies on sysout and is setup for supporting automated testing of functionalities and code.
 * **Code clean up** - The code of Compendium was cleaned up. This includes for example: removing jar dependencies; dependencies on proprietary Sun API; reference to discontinued libraries (e.g fobs); referral to updated libraries in dependencies; etc.
+* **Review of open bugs on bugzilla** - We reviewed all known open bugs and open support queries for Compendium 2.0 on bugzilla. In total more than 100 issues were reviewed and migrated as part of this process.
 
 # Bug fixes
 * **Welcome screen in help** - The welcome screen entry in the help menu which would cover an open project was removed.
