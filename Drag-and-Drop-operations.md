@@ -1,1 +1,1 @@
-# this is to define behavrior of CompendiumNG while using Drag and Drop actions
+this is to define behavior of CompendiumNG while using Drag and Drop actions
