@@ -13,19 +13,19 @@ When using DnD of content within CompendiumNG the following rules should be cons
 <td></td><td>Modifier 3*</td> <td>Action</td>
 </tr>
 <tr><td>Linux</td> 
-<td></td><td>none</td> <td>move node; (manipulate link); if between maps create transclusion; if dragged over map node move into that map</td>
+<td></td><td>none</td> <td>move node; (manipulate link); if between maps create transclusion; if dragged and released over map node move into that map</td>
 <td></td><td>Ctrl</td> <td>make shortcut</td> 
 <td></td><td>Shift</td> <td>clone node</td>
 <td></td><td>???</td> <td>???</td>
 </tr>
 <tr><td>Windows</td> 
-<td></td><td>none</td> <td>move node; (bend link); if between maps create transclusion; if dragged over map node move into that map</td>
+<td></td><td>none</td> <td>move node; (manipulate link); if between maps create transclusion; if dragged and released over map node move into that map</td>
 <td></td><td>Ctrl</td> <td>make shortcut</td> 
 <td></td><td>Shift</td> <td>clone node</td>
 <td></td><td>???</td> <td>???</td>
 </tr>
 <tr><td>Mac</td> 
-<td></td><td>none</td> <td>move node; (bend link); if between maps create transclusion; if dragged over map node move into that map</td>
+<td></td><td>none</td> <td>move node; (manipulate link); if between maps create transclusion; if dragged and released over map node move into that map</td>
 <td></td><td>Apple Key</td> <td>make shortcut</td> 
 <td></td><td>Ctrl</td> <td>clone node</td>
 <td></td><td>???</td> <td>???</td>
