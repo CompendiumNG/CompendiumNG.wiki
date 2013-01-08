@@ -14,7 +14,7 @@ This page collects changes made to CompendiumNG as part of the M1 development. I
 * **Review of open bugs on bugzilla** - We reviewed all known open bugs and open support queries for Compendium 2.0 on bugzilla. In total more than 100 issues were reviewed and migrated as part of this process.
 
 # Bug fixes
-* **Compendium is stuch on top** - The infamous bug of compendium being stuck on top of all windows, in effective dissabling Alt+Tag, etc. was fixed!
+* **Compendium is stuck on top** - The infamous bug of compendium being stuck on top of all windows, in effective dissabling Alt+Tag, etc. was fixed!
 * **Welcome screen in help** - The welcome screen entry in the help menu which would cover an open project was removed.
 * **Delay in opening maps when audio feedback is activated** - Audio feedback was removed from CompendiumNG M1.
 * **SQL databas tables** - CompendiumNG now correctly generates tables for database on mysql 5.5.
