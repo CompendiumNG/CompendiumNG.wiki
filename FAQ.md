@@ -12,4 +12,8 @@ Thank you Michelle for providing the following two options to help Compendium lo
 
 Look here for [the complete thread discussion this solution] (http://compendium.open.ac.uk/bugzilla/show_bug.cgi?id=981).
 
+### How do I format links?
+In Compendium 2.0 beta 1 (and also CompendiumNG) it's possible to set color, width and style for a line.
+To show the toolbar which edits these properties, select View->Toolbars->Reset toolbars to default. This is the only way to show the link format toolbar for now (Jan 9, 2013).
+
 **Note:** The old FAQ hosted by the kmi shoud be reviewed and moved here [Kmi FAQ] (http://projects.kmi.open.ac.uk/compendium/faq/) for Compendium. _(Comment: need to be updated/redone and included here)_
