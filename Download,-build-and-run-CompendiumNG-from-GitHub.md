@@ -6,7 +6,7 @@ Before you can install CompendiumNG from GitHub you need to install the followin
 
 # I. Getting and building the source
 If you have the above packages installed you can download and build the code as follows. Please note that you have to preplace 'XXX' with the branch you want to test. For instance if you want to build and test the main branch replace 'XXX' with 'master. For a summary of the code stability of the current development branch (M1) see 'Current status of branch' below.
-* get the code: `git clone -branch=XXX https://github.com/CompendiumNG/CompendiumNG.git`
+* get the code: `git clone -b XXX https://github.com/CompendiumNG/CompendiumNG.git`
 * switch into the CompendiumNG directory that was just created
 * build the code: `mvn package` (this will also get all dependencies for you)
 
