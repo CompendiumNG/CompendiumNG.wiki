@@ -2,7 +2,7 @@ _The following steps were tried on Windows 7 32 bit_
 
 _Although these instructions allow you to obtain a JAR, it couldn't be possible for the author to run it_
 
-# Get the required tools for building CompendiumNG and set environment variables
+# 1. Get the required tools for building CompendiumNG and set environment variables
 To build CompendiumNG you have to install Maven and JDK. Setting environment variables is necessary to make the toolchain work. Maven needs to know where the JDK is.
 
 ## Maven
@@ -24,11 +24,11 @@ To build CompendiumNG you have to install Maven and JDK. Setting environment var
 3. Run the downloaded installer. It may install also the JRE (Java Runtime Environment), which is required for running Java applications (JAR files)
 4. Set environment variable `JAVA_HOME` to the base directory of the JDK which has been just installed. The directory could be `C:\Program Files\Java\jdk1.7.0_11` and the process is analog to setting PATH for Maven.
 
-# Get the sources
+# 2. Get the sources
 1. Download the sources as a ZIP from https://github.com/CompendiumNG/CompendiumNG/
 2. Unpack the sources to a folder, like `C:\temp\CompendiumNG-master`. Be sure that `pom.xml` exists in that folder
 
-# Run Maven
+# 3. Run Maven
 1. Open a command prompt and move to the sources folder: `cd C:\temp\CompendiumNG-master`. I ran it as an administrator.
 2. Issue `mvn package`
 3. Check that the message BUILD SUCCESS appears in the log of Maven
