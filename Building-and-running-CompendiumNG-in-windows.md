@@ -22,17 +22,19 @@ To build CompendiumNG you have to install Maven and JDK. Setting environment var
 
 # 2. Get the sources
 1. Download the sources as a ZIP from https://github.com/CompendiumNG/CompendiumNG/
-2. Unpack the sources to a folder, like `C:\temp\CompendiumNG-master`. Be sure that `pom.xml` exists in that folder
+2. Select the desired branch to build. To have an idea about which branch to build, look at the [[repository rules|https://github.com/CompendiumNG/CompendiumNG/wiki/Repository-Rules]]
+3. Unpack the sources to a folder, like `C:\temp\CompendiumNG-master`. Be sure that `pom.xml` exists in that folder
 
 # 3. Run Maven
 1. Open a command prompt and move to the sources folder: `cd C:\temp\CompendiumNG-master`. I ran it as an administrator.
 2. Issue `mvn package`
 3. Check that the message BUILD SUCCESS appears in the log of Maven
-4. You find the JAR of CompendiumNG in `C:\temp\CompendiumNG-master\target`
+4. You find the JAR of CompendiumNG in `C:\temp\CompendiumNG-master\target`. There are two JAR files: `CompendiumNG-2.0.1-SNAPSHOT-jar-with-dependencies.jar` and `CompendiumNG-2.0.1-SNAPSHOT.jar`.
 
 # 4. Put it all together
-_Although these instructions allow you to obtain a JAR, it couldn't be possible for the author to run it_ **Note:** You are almost there. The jar file expects a number of other files to be relative to it. So you want to copy everything that is needed into a single directory to execute compendium from:
-* create a directory from which you can rund CompendiumNG from e.g. `md compendiumng`
-* copy the 'jar' file that you have created there make sure it is labeled `compendium.jar`
-* copy also the following files there: 'Compendium.bat'; 'Compendium.dtd'; the complete 'System' directory
-Now you should be able to start CompendiumNG using the 'bat' file in the directory that you just created
+The JAR file expects a number of other files to be relative to it. So you want to copy everything that is needed into a single directory to execute compendium from:
+1. Create a directory from which you can run CompendiumNG (e.g. `md compendiumng` from a command line) 
+2. Copy the contents of `C:\Program Files\Compendium` folder from an existing installation of Compendium in the folder `compendiumng` created at the previous step
+3. Copy the `CompendiumNG-2.0.1-SNAPSHOT.jar` file that Maven has built in the previous steps, paste it in `compendiumng\system\lib` Rename it `compendium.jar`.
+
+Now you can start CompendiumNG using the 'bat' file in folder `compendiumng`!
