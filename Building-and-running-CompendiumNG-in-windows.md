@@ -10,7 +10,11 @@ To build CompendiumNG you have to install Maven and JDK. Setting environment var
 4. Open a command prompt and issue `mvn --version`: check that a message like _'mvn' is not recognized as an internal or external command, operable program or batch file_ does not appear
 
 ### Remarks
-#### How to add a directory in the PATH environment variable
+#### How to add a directory in the PATH environment variable:
+1. Click start button and search for `Edit system environment variables`, then start it. Click on `Environment Variables...`
+2. Select PATH from System Variables and add the desired directory, separated from the other by a `;`
+
+A command line approach:
 1. Open `cmd` as an administrator
 2. Issue `SET PATH=%PATH%;directory`. `directory` is a placeholder for your dir. For example `set path=%path%;C:\temp\apache-maven-3.0.4\bin`
 
