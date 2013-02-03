@@ -2,24 +2,24 @@ This page collects changes made to CompendiumNG as part of the M1 development. I
 
 # Improvements 
 ## From a user perspective
-* **Zooming in maps using the mouse wheel** - Now you can press [Ctrl] when using the mouse wheel in order to change the zoom level in maps. _(In order to make keyboard shortcuts in Compendium more compatible with other software [F2] was dissacociated with zooming)_
-* **File associations** - File associations with external programs are now handled in an OS independet way. That is Compendium no longer requires setting of applications, but uses the default settings of your computer instead.
+* **Zooming in maps using the mouse wheel** - Now you can press [Ctrl] when using the mouse wheel in order to change the zoom level in maps. _(In order to make keyboard shortcuts in Compendium more compatible with other software [F2] was disassociated with zooming)_
+* **File associations** - File associations with external programs are now handled in an OS independent way. That is Compendium no longer requires setting of applications, but uses the default settings of your computer instead.
 * **Internet search** - It is now possible to deactivate internet search for node labels. This was particularly requested in the context of handling sensitive content with Compendium.
 
 ## From a development / technical perspective
-* **Maven support** - CompendiumNG now handles dependencies through maven which allows to deal with dependent projects in a dynamic and automized fashion, hence minimizing manual work related to dependencies.
-* **Support of continuous integration (CI)** - After reviewing different [CI solutions](https://github.com/CompendiumNG/CompendiumNG/issues/34) CompendiumNG development in now making use of Cloudbees for improved agile development support. It also allows us to provide an up to date build status of the development branch of CompendiumNG.
-* **Improved logging and testing** - CompendiumNG no longer relies on sysout and is setup for supporting automated testing of functionalities and code.
-* **Code clean up** - The code of Compendium was cleaned up. This includes for example: removing jar dependencies; dependencies on proprietary Sun API; reference to discontinued libraries (e.g fobs); referral to updated libraries in dependencies; etc.
-* **Review of open bugs on bugzilla** - We reviewed all known open bugs and open support queries for Compendium 2.0 on bugzilla. In total more than 100 issues were reviewed and migrated as part of this process.
+* **Maven support** - CompendiumNG now handles dependencies through Maven which allows to deal with dependent projects in a dynamic and automatized fashion, hence minimizing manual work related to dependencies.
+* **Support of continuous integration (CI)** - After reviewing different [CI solutions](https://github.com/CompendiumNG/CompendiumNG/issues/34) CompendiumNG development in now making use of [[ Cloudbees | http://www.cloudbees.com]] for improved agile development support. It also allows us to provide an up to date build status of the development branch of CompendiumNG.
+* **Improved logging and testing** - CompendiumNG no longer relies on System.out/err and is setup for supporting automated testing of functionalities and code.
+* **Code clean up** - The code of CompendiumNG was cleaned up. This includes for example: removing jar dependencies; dependencies on proprietary Sun API; reference to discontinued libraries (e.g fobs); referral to updated libraries in dependencies; etc.
+* **Review of open bugs on Compendium bugzilla** - We reviewed all known open bugs and open support queries for Compendium 2.0 on its' bugzilla. In total more than 100 issues were reviewed and migrated as part of this process.
 
 # Bug fixes
-* **Compendium is stuck on top** - The infamous bug of compendium being stuck on top of all windows, in effective dissabling Alt+Tag, etc. was fixed!
+* **Compendium is stuck on top** - The infamous bug of compendium being stuck on top of all windows, in effective disabling Alt+Tab, etc. was fixed!
 * **Welcome screen in help** - The welcome screen entry in the help menu which would cover an open project was removed.
 * **Delay in opening maps when audio feedback is activated** - Audio feedback was removed from CompendiumNG M1.
-* **SQL databas tables** - CompendiumNG now correctly generates tables for database on mysql 5.5.
+* **SQL database tables** - CompendiumNG now correctly generates tables for database on MySQL 5.5 and on.
 * **Scribble layer zoom** - We ensured that the scribble layer zooms correctly with the nodes view.
-* **File permissions under Linus** - File permissions under Linux are now set correctly.
+* **File permissions under Linux** - File permissions under Linux are now set correctly.
 * **Missing images in help files** - Missing images in the Compendium help were added.
 
 # Discontinued features
