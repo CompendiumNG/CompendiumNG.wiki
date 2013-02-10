@@ -32,6 +32,7 @@ Generally I think the Window header should read 'CompendiumNG Installer' rather 
 [[Installer-Screen-4-description2.png|'Screen 4 description 2']]
 
 'Configuration Files' should start with a capital 'C' and 'F'.
+
 **Description should read:**
 'Configuration Files' is a required componend for the CompendiumNG installation. It contains all configuration files necessary for running CompendiumNG.
 
