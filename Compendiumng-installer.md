@@ -1,0 +1,52 @@
+## notes
+* CompendiumNG installer which is available from version 2.1.0 (M1) commit Feb-18-2013.
+## installation procedure
+* before installation
+ * step 1 make sure you backup your data
+ * step 2 double-check step 1
+ 
+if you have previous installation of Compendium you should know that CompendiumNG team made 
+an effort to eliminate risk that CompendiumNG messes up your existing data. Note that there is different directory structure (see below) in CompendiumNG. However we are just people and something could be forgotten so really make your backup even if you think you don't have to. 
+
+If you have previous installation of CompendiumNG which was officially released (2.1.0 is the first one)
+you should make also backup of you configurations (~/.compendiumng) directory
+
+The installer is built with help of [[Izpack | http://www.izpack.org ]]. Installation 
+can be run with graphical GUI or on the console. 
+
+run installer 
+* either as: java -jar CompendiumNG-installer.jar (GUI mode)
+* or as java -jar CompendiumNG-installer.jar -console (in text mode)
+
+and of course, any decent Operating system should allow to run it via double-click
+prerequisite here is correctly installed java.
+
+## after install
+
+### directory layout
+CompendiumNG is trying to stick with principle that user data, application, and configuration should be strictly separated. CompendiumNG installs into three main locations. You can change any of these locations as you wish but bear in mind that once you change it, data in location which is not configured becomes invisible to the CompendiumNG applications. By default CompendiumNG uses following locations:
+
+* configuration directory: linux: ~/.compendiumng, windows: %USER_HOME%/.compendiumng
+ * can't be changed unless you modify the source code
+ * this is the only location that is predictably for CompendiumNG, the rest is configurable
+ * there is main configuration file main.properties which defines many aspects of the CompendiumNG application. From this file you can read other locations or change them.
+ * other user configuration files will go here
+* user data directory
+ * default on Linux (~/CompendiumNG-data), Windows (%USER_HOME%/CompendiumNG-data)
+ * this is where all map/database data are stored
+ * each database have its' own directory
+ * linked files are stored in directory that is shared among all databases
+* backup directory (default: ~/CompendiumNG-backup)) but it is strongly encouraged  to put it on another physical drive
+* export directory (default: ~/CompendiumNG-export)) but it is strongly encouraged  to put it on another physical drive
+ * this is used whenever you use the export functions
+* application directory (Linux default: ~/CompendiumNG, Win default: %USER_HOME%/CompendiumNG)
+ * Don't store any data to this directory since with next update it will be overwritten.
+ * if there is some configuration file in the application directory then it is a bug.
+ * It is assumed that application location might be system area and that user running CompendiumNG is not able to write to the location. So feel free to report any occurrence when CompendiumNG modifies,stores or deletes some file in the application directory (with exception of the installer)
+
+## first run
+during first run any directory that is configured/needed will be checked for existence and created
+so you don't have to worry if they don't exist before you start the application first time.
+
+There is also log file so if you have problems to run installation which you are not able to resolve at your own head over to [Issue tracking system]
+
