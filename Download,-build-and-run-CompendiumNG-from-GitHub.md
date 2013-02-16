@@ -1,5 +1,9 @@
 You can continuously follow the latest developments of CompendiumNG by installing it directly from GitHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
+### version 2.1.0 (M1a and later) ###
+From version 2.1.0 you can download installer that will install CompendiumNG for your.
+go to [[ CompendiumNG installer ]]
+
 ### There is a guide for [[building and running CompendiumNG in Windows]]!
 
 Before you can install CompendiumNG from GitHub you need to install the following software on your machine. To download and for instructions on them simply follow these links. If you are running Linux these may already be installed or generally should be available through your package manager:
