@@ -1,15 +1,17 @@
 ## notes
-* CompendiumNG installer which is available from version 2.1.0 (M1) commit Feb-18-2013.
+* This applies to CompendiumNG installer which is available from version 2.1.0 (M1) appx. from Feb-18-2013.
+
 ## installation procedure
-* before installation
- * step 1 make sure you backup your data
+* before installation:
+ * step 1 make sure you backed-up your data and configuration
  * step 2 double-check step 1
  
 if you have previous installation of Compendium you should know that CompendiumNG team made 
-an effort to eliminate risk that CompendiumNG messes up your existing data. Note that there is different directory structure (see below) in CompendiumNG. However we are just people and something could be forgotten so really make your backup even if you think you don't have to. 
+an effort to eliminate risk that CompendiumNG messes up your existing data. Note that there is different directory structure layout (see below) in CompendiumNG. However we are just people and something could be forgotten so really make your backup even if you think you don't have to. 
 
-If you have previous installation of CompendiumNG which was officially released (2.1.0 is the first one)
-you should make also backup of you configurations (~/.compendiumng) directory
+If you have previous installation of released version of CompendiumNG (2.1.0 is the first one)
+you should make also backup of you configurations (~/.compendiumng) directory before starting installation.
+Note that there is no GUI configuration tool anywhere in CompendiumNG application so you have to edit any *.properties file with help of any current text editor if you need to merge in your configuration modifications. 
 
 The installer is built with help of [[Izpack | http://www.izpack.org ]]. Installation 
 can be run with graphical GUI or on the console. 
@@ -48,5 +50,5 @@ CompendiumNG is trying to stick with principle that user data, application, and 
 during first run any directory that is configured/needed will be checked for existence and created
 so you don't have to worry if they don't exist before you start the application first time.
 
-There is also log file so if you have problems to run installation which you are not able to resolve at your own head over to [Issue tracking system]
+There is also log file so if you have problems to run installation which you are not able to resolve at your own head over to the [Issue tracking system] or ask in the [CompendiumNG discussion mail-list/phorum]
 
