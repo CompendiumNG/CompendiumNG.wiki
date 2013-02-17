@@ -17,6 +17,12 @@ This page collects changes made to CompendiumNG as part of the M1 development. I
 * **Review of open bugs on Compendium bugzilla** - We reviewed all known open bugs and open support queries for Compendium 2.0 on its' bugzilla. In total more than 100 issues were reviewed and migrated as part of this process.
 
 # Bug fixes
+Up to date list of bugs for M1
+ - [[ M1a (closed) | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=1&page=1&state=closed ]]
+ - [[ M1a (open) | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=1&page=1&state=open ]]
+ - [[ M1b (closed) | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=7&page=1&state=closed ]]
+ - [[ M1b (open) | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=7&page=1&state=open ]]
+
 * **Compendium is stuck on top** - The infamous bug of compendium being stuck on top of all windows, in effective disabling Alt+Tab, etc. was fixed!
 * **Welcome screen in help** - The welcome screen entry in the help menu which would cover an open project was removed.
 * **Delay in opening maps when audio feedback is activated** - Audio feedback was removed from CompendiumNG M1.
