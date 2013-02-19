@@ -2,12 +2,19 @@ As a community driven project we are continuously looking for people with great 
 
 # Prerequisites
 To become involved you will need the following. Please note that you have to preplace 'XXX' with the branch you want to work on (e.g. M1 for development branch of the first milestone):
-* install [maven](http://maven.apache.org/download.html) (preferable 3+)
-* install [eclipse](http://www.eclipse.org/downloads) (java edition or SDK should be fine)
-* install [git](http://git-scm.com/downloads)
+* install [Java Development Kit] () _(*1)_
+* install [maven](http://maven.apache.org/download.html) _(*2)_
+* install [git](http://git-scm.com/downloads) _(*3)_
+* install [eclipse](http://www.eclipse.org/downloads) _(*4)_
 * get the code through git: `git clone -b XXX https://github.com/CompendiumNG/CompendiumNG.git` 
 
-**Note:** If you are new to git and if you and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git. Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
+**Notes:** 
+_(*1) jdk in Windows:_ You may have to set the environment variable 'JAVA_HOME' as described [here] (https://confluence.atlassian.com/display/CONF26/Set+JAVA_HOME+variable+in+Windows); 
+_(*2) maven:_ preferable version 3+; _Windows:_ You may want to set your environment variables 'MAVEN_HOME' as described [here] (https://blogs.oracle.com/rdara/entry/maven_setup_windows);
+_(*3) git:_ If you are new to git and if you and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git; _(*4) eclipse:_ java edition or SDK should be fine; eclipse is not needed for accessing and building the code but is highly recommended for development;
+ 
+
+Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
 
 # Getting started:
 You managed to pull the latest code version from GitHub and want to start working? There are a number of things to look for:
