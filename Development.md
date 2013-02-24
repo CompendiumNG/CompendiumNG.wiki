@@ -15,8 +15,14 @@ _(*3) git:_ If you are new to git and if you and want to get started working on 
  
 Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
 
-# II. Start working with the code (Eclipse)
-Make sure you followed the steps in I to get the code onto your machine, if you have the code and want to start working on it you can use and IDE (ntegrated development environment). For your convenience we provide instructions on how to use the Eclipse IDE:
+# II. Start working with the code
+In order to work on the CompendiumNG code you may want to use an IDE (integrated development environment) which supports you with syntax highlithing, importing libraries, etc. There are different options for this and we have set up CompendiumNG through 'maven' in a way that does not require you to use a specific IDE. Some of your options are
+
+### Eclipse/STS (Sprint Tool Suit)
+[Eclipse/STS] (http://www.springsource.org/downloads/sts-ggts) has the advantage that it comes with 'm2e' and 'git' included, so one you can get everything you need in one download (Thank you to Ron for this hint).
+
+### Eclipse
+For your convenience we provide instructions on how to use the Eclipse IDE:
 * install [eclipse](http://www.eclipse.org/downloads) _(*1)_
 * install [m2e] (http://eclipse.org/m2e/download/) _(*2)_
 * You are ready to open the code in eclypse _(*3)_
