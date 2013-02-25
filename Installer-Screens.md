@@ -6,6 +6,9 @@ Generally I think the Window header should read 'CompendiumNG Installer' rather 
 
 [[Installer-Screen-1.png|'Screen 1']]
 
+**Note:**
+* Adjust screen width so that the vertical scroll bar disapears. [Tried to fix this already in a commit]
+
 ***
 
 #Screen 2:
@@ -13,7 +16,7 @@ Generally I think the Window header should read 'CompendiumNG Installer' rather 
 
 ***
 
-#Screen 43:
+#Screen 3:
 [[Installer-Screen-3.png|'Screen 3']]
 
 ###Screen 3b:
@@ -22,30 +25,29 @@ Generally I think the Window header should read 'CompendiumNG Installer' rather 
 ***
 
 #Screen 4:
-###Details for 'core'
+###Details for 'Core'
 [[Installer-Screen-4-description1.png|'Screen 4 description 1']]
 
-**Description should read:**
-'Core' is a required componend for the CompendiumNG installation. It contains all the main programm files necessary for running CompendiumNG.
+**Note:**
+Should add "_': " around the name of the component: 'Core' is a required ...[Tried to fix this already in a commit]
 
-###Details for 'configuration files'
+###Details for 'Configuration Files'
 [[Installer-Screen-4-description2.png|'Screen 4 description 2']]
 
-'Configuration Files' should start with a capital 'C' and 'F'.
-
-**Description should read:**
-'Configuration Files' is a required componend for the CompendiumNG installation. It contains all configuration files necessary for running CompendiumNG.
+**Note:**
+Should add "_': " around the name of the component: 'Configuration Files' is a ... [Tried to fix this already in a commit]
 
 ###Details for 'OS-shortcuts'
 [[Installer-Screen-4-description3.png|'Screen 4 description 3']]
-
-**Description should read:**
-'OS Shortcuts' is a highly suggested componend for the CompendiumNG installation. It contains starters for different OS, which will allow you install and to run CompendiumNG on a USB stick of through a cloud service.
 
 ***
 
 #Screen 5:
 [[Installer-Screen-5.png|'Screen 5']]
+
+**Note:**
+* There is no desktop icon created under Linux (Debian)
+* I also wonder if we sould simply create a startup menu entry and drop this screen?
 
 ***
 
@@ -57,6 +59,9 @@ Generally I think the Window header should read 'CompendiumNG Installer' rather 
 #Screen 7:
 [[Installer-Screen-7.png|'Screen 7']]
 
+**Note:**
+* The entry 'Generate an automatic installation script' creates only an empt XML file.
+* If possible drop this screen and replace with a customized 'html' panel.
 This page should contain a short message like:
 Congratulations, you have successfully installed CompendiumNG. You can now start connecting your ideas. For further information about CompendiumNG, or if you have any questions or suggestions please visit us at CompendiumNG.org.
 
