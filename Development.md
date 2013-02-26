@@ -49,7 +49,7 @@ When you have some bug fix you want to contribute to the source:
  * clone your repository locally so you can work on it. 
  * After you fixed and tested you contribution commit your changes to your local repository
   * please choose sensible comments when committing your work.
-  * if you want to refer to certain issue in your commit message user #123 and it will become link to that
+  * if you want to refer to certain issue in your commit message use #123 and it will become link to that
  issue
    * push your work to your GitHub repository
  * issue a pull request (in GitHub) so core developers can review and merge the code.
