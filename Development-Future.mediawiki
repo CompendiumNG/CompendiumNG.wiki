@@ -4,36 +4,26 @@
 |-
 ! Milestone!! Description of main development focus of milestone
 |-
-!M1
-|general refactoring for improving code quality and application usability (for our progress see the current [[list of changes in M1]])
+!2.2
+|general refactoring for improving code quality and application usability (for our progress see the current [[list of changes in 2.1.1]])
 |-
-!M2
+!2.4
 |modular application - convert CompendiumNG into a [[Modular Design|modular]] application (probably osgi based) 
 |-
-!M3
+!2.6
 |rework of information storage (rework current information storage into InformationBase, provide old format import/export + other )
 |-
-!M4
+!2.8
 |RCP frontend - provide RCP (eclipse/netbeans/other?) based frontend
 |-
-!M5
+!3.0
 |collaboration features - focus on collaboration features
 |-
 |}
 
-== Roadmap ==
-; version 3.0
-
-1. fully mavenize the project<br/>
-2. convert it to OSGi/eclipse/RCP application<br/>
-3. fix some bugs and implement some features
-
-; version 4.0
-
-no details available yet
 
 == Future use of Compendium ==
-We are sure that these examples are only scratchig the surface of what you can do with Compendium. Instead of ascribing particular usages of Compendium we want to put you in charge of creating and discovering usages of Compendium that are useful to you. In the near future we therefore aim to make it even easier to genereate new ways of using CompendiumNG for differen purposes and to share these means with others. Here is what we intend to implement over the course of 2013 to facilitate you with this (well at least we hope to implement some of the ideas below):
+Instead of ascribing particular usages of Compendium we want to put you in charge of creating and discovering usages of Compendium that are useful to you. In the near future we therefore aim to make it even easier to genereate new ways of using CompendiumNG for differen purposes and to share these means with others. Here is what we intend to implement over the course of 2013 to facilitate you with this (well at least we hope to implement some of the ideas below):
 * Substantially improve the collaboration features of Compendium, so that you can work with others on a set of maps simultaneously, comment on nodes or extend maps. Some of these features may come as part of a branch of Compendium developed by CogNexus (~version 1.7).
 * Enable the creation of user specified sets of nodes and make the use of 'stencil' and link templates easier. This will enable the flexible adaptation of Compendium to different usage scenarios. As a result you can more easily create an [[information base (IB)]] that is suited to your particular usage scenarios, or have changing IB templates for different usages such as dialogue mapping, creating a mind map, or something completely new, e.g. you want to create a company directory with Compendium? Or you want conduct a social network analysis? Compendium will easily be adjustable to your needs.
 * Create a central repository of templates of Compendium adptations for different usage scenarios. This will enable you to browse, find, share and collectively develop different usages of Compendium.
