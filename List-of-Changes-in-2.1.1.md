@@ -6,7 +6,7 @@ This page collects changes made to CompendiumNG as part of the M1 development. I
 * **File associations** - File associations with external programs are now handled in an OS independent way. That is Compendium no longer requires setting of applications, but uses the default settings of your computer instead.
 * **Internet search** - It is now possible to deactivate internet search for node labels. This was particularly requested in the context of handling sensitive content with Compendium.
 * **CompendiumNG Installer** - CompendiumNG now has multi-platform installer
-* **directory Layout** - Directory Layout has been changed significantly so it follows data/application/setting separation concepts. See [[CompendiumNG installer]] - chapter "directory layout" for details
+* **Directory Layout** - Directory Layout has been changed significantly so it follows data/application/setting separation concepts. See [[CompendiumNG installer]] - chapter "directory layout" for details
 
 
 ## From a development / technical perspective
