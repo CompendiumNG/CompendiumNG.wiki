@@ -38,7 +38,7 @@ _(*2) m2e:_ To install open Eclipse go to 'Help>Install New Software...'. In the
 You managed to pull the latest code version from GitHub and want to start working? There are a number of things to look for:
 * First up, if you are interested in the development of Compendium please join the [developer mailing list] (http://tech.groups.yahoo.com/group/compendium_dev/) where we discuss current and future development of Compendium. Yes we know, joining Yahoo! groups can be a pain but for now it is the next best thing.
 * Have a look at the [[repository rules]] in order to understand how we organize commits to the source code repositry.
-* Become familiar with the [[CompendiumNG development future]] to learn about our plans for the near and mid term future of CompendiumNG.
+* Become familiar with the [[CNG Development Future|Development Future]] to learn about our plans for the near and mid term future of CompendiumNG.
 * And of course become familiar with the way how we are using the [[issue tracking system]] and pick an open problem to get started.
 
 # IV. Pushing your changes back to GitHub:
