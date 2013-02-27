@@ -20,7 +20,7 @@ If you have the above packages installed you can download and build the code as 
 
 M1 status on Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/badge/icon)](https://compendium-ng.ci.cloudbees.com/job/compendium-ng/)
 
-### You can look here for a [[List of Changes in M1]]
+### You can look here for a [[List of Changes in 2.1.1]]
 
 # II. Install and run the code
 ### Linux
