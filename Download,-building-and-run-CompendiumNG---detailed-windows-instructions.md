@@ -3,9 +3,6 @@ _The following steps were tried on Windows 7 32 bit_
 # 1. Get the required tools for building CompendiumNG and set environment variables
 To build CompendiumNG you have to install Maven and JDK. Setting environment variables is necessary to make the toolchain work. Maven needs to know where the JDK is.
 
-
-
-
 ## Maven
 1. Download [Maven (Binary zip)] (http://maven.apache.org/download.cgi)
 2. Unpack the ZIP into a folder, such as `C:\temp\apache-maven-3.0.4`
