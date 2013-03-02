@@ -1,25 +1,10 @@
 As a community driven project we are continuously looking for people with great spirit and vision to support us in our efforts!
 
-# I. Get the code
-To become involved you will need the following. Please note that you have to preplace 'XXX' with the branch you want to work on (e.g. 2.1.1 for development branch of the first milestone):
-* install [Java Development Kit] (http://www.oracle.com/technetwork/java/javase/downloads/index.html) _(*1)_
-* install [maven](http://maven.apache.org/download.html) _(*2)_
-* install [git](http://git-scm.com/downloads) _(*3)_
-* get the code through git: `git clone -b XXX https://github.com/CompendiumNG/CompendiumNG.git` 
-
-
-**Notes:**
-_Linux:_ You should be able to find maven and git in your distributions code repository (the should install the Java development kit automatically as dependency).
-_(*1) jdk in Windows:_ You may have to set the environment variable 'JAVA_HOME' as described [here] (https://confluence.atlassian.com/display/CONF26/Set+JAVA_HOME+variable+in+Windows); 
-_(*2) maven:_ You need version 3.0.4 or higher; _Windows:_ You may want to set your environment variables 'MAVEN_HOME' as described [here] (https://blogs.oracle.com/rdara/entry/maven_setup_windows);
-_(*3) git:_ If you are new to git and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git.
- 
-Also, you can find further instructions on how to build and install the code from GitHub here: [[Download, build and run CompendiumNG from GitHub]].
+# I. Get the source code from GitHub
+You can find a description of this and the installation of required prerequisits on the page: [[Download, build and run CompendiumNG from GitHub]].
 
 # II. Start working with the code
 In order to work on the CompendiumNG code you may want to use an IDE (integrated development environment) which supports you with syntax highlithing, importing libraries, etc. There are different options for this and we have set up CompendiumNG through 'maven' in a way that does not require you to use a specific IDE. Some of your options are.
-
-
 
 ### Eclipse/STS (Sprint Tool Suite)
 [Eclipse/STS] (http://www.springsource.org/downloads/sts-ggts) has the advantage that it comes with 'm2e' and 'git' included, so one you can get everything you need in one download (Thank you to Ron for this hint).
