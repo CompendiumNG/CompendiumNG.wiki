@@ -1,4 +1,4 @@
-# checklist:
+checklist
 * remove any debug features 
 * change debug level to "WARN"
 * remove "-SNAPSHOT" from release version in all pom.xml
