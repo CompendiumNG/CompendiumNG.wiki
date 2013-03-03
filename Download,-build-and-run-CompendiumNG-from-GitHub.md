@@ -5,7 +5,7 @@ You can continuously follow the latest developments of CompendiumNG by installin
 #### List of change in the latest development branch: [[List of Changes in 2.1.1]]
 
 ## I. Install required software
-Before you can install CompendiumNG from GitHub you need to install the following software on your machine. To download and for instructions on them simply follow these links. If you are running Linux these may already be installed or generally should be available through your package manager. You can als find [[more detailed instructions for Windows|Download, building and run CompendiumNG - detailed windows instructions]] here.
+Before you can install CompendiumNG from GitHub you need to install the following software on your machine. To download and for instructions on them simply follow these links. If you are running Linux these may already be installed or generally should be available through your package manager. You can als find [[more detailed instructions for Windows|Download, build and run CompendiumNG - detailed windows instructions]] here.
 
 * [Java Development Kit] (http://www.oracle.com/technetwork/java/javase/downloads/index.html) _(*1)_
 * [maven](http://maven.apache.org/download.html) _(*2)_
