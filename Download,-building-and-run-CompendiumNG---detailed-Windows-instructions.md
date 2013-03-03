@@ -39,4 +39,4 @@ Please note that you have to preplace 'XXX' with the branch you want to test. Fo
 1. Open a command prompt and move to the sources folder e.g. `cd C:\workspace\CompendiumNG`. 
 2. Issue `mvn clean package`
 3. Check that the message BUILD SUCCESS appears in the log of Maven (it will take few minutes)
-4. You find the JAR of CompendiumNG installer in `C:\temp\CompendiumNG-master\target`. Simply look for the file that ends in _-installer.jar_. For more detailed instructions on how to install the application using the installer look at our page for the CompendiumNG installer
+4. You find the JAR of CompendiumNG installer in `C:\temp\CompendiumNG-master\target`. Simply look for the file that ends in _-installer.jar_. Double click should start the installer, otherwise right click and select 'Open With Java Runtime'. For more detailed instructions on how to install the application using the installer look at our page for the CompendiumNG installer
