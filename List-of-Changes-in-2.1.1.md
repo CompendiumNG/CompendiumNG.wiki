@@ -1,4 +1,4 @@
-This page collects changes made to CompendiumNG as part of the M1 development. In other words everything listed here differs between Compendium 2.0 Beta and CompendiumNG-M1.
+This page collects changes made to CompendiumNG as part of the 2.1.1 development. In other words everything listed here differs between Compendium 2.0 Beta and CompendiumNG 2.1.1.
 
 # Improvements 
 ## From a user perspective
