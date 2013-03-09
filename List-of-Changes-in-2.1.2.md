@@ -14,7 +14,7 @@ TBD
 
 * **xxx** - yyy
 
-**There is also [[a list of all changes done in 2.1.1 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=1&page=1&state=closed ]].**
+**There is also [[a list of all changes done in 2.1.2 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
 
 # Discontinued features
 * **xxx** - yyy
