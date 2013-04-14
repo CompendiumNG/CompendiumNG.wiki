@@ -28,7 +28,7 @@ prerequisite here is correctly installed java.
 ### directory layout
 CompendiumNG is trying to stick with principle that user data, application, and configuration should be strictly separated. CompendiumNG installs into three main locations. You can change any of these locations as you wish but bear in mind that once you change it, data in location which is not configured becomes invisible to the CompendiumNG applications. By default CompendiumNG uses following locations:
 
-* configuration directory: linux: ~/.compendiumng, windows: %USER_HOME%/.compendiumng
+* configuration directory: linux: ~/compendiumng_config, windows: %USER_HOME%/compendiumng_config
  * can't be changed unless you modify the source code
  * this is the only location that is predictably for CompendiumNG, the rest is configurable
  * there is main configuration file main.properties which defines many aspects of the CompendiumNG application. From this file you can read other locations or change them.
