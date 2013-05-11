@@ -2,9 +2,10 @@ This page collects changes made to CompendiumNG as part of the 2.1.2 development
 
 # Improvements 
 ## From a user perspective
-TBD
+<a more verbose summary, that can be used for the relaease note>
 
 **The changes in detail:** 
+* **Improved panning and zooming** - CNG now allows panning and zooming according to the standart used by other canvas based software
 * **xxx** - yyy
 
 ## From a development / technical perspective
