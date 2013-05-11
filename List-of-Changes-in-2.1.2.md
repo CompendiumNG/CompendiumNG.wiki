@@ -22,4 +22,4 @@ This page collects changes made to CompendiumNG as part of the 2.1.2 development
 **There is also [[a list of all changes done in 2.1.2 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
 
 # Discontinued features
-* **xxx** - yyy
+* **Nothing** - No major (or minor) features of CNG were removed as part of this release.
