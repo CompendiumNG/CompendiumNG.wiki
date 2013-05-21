@@ -3,7 +3,7 @@ The issue tracking system provides a central repository of ideas, features sugge
 **However, please note:** 
 * If you have any _suggestions for improvements_ or new functionality please use our [feature suggestion page (FSP)] (https://compendiumng.uservoice.com) instead. 
 * If you report a bug it is _extremely helpful_ if you can describe an exact list of steps for us on how we can replicate the bug.
-* When you use the issue system _please do a quick search first_ to make sure that your bugis not reported already!
+* When you use the issue system _please do a quick search first_ to make sure that your bug is not reported already!
 
 ### Labels
 We are using different labels to group issues into different categories. Furthermore, to better keep track of these issues we are using colour codes to group them:
