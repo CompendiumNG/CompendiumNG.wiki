@@ -42,13 +42,13 @@ Please note that you have to replace 'XXX' with the branch you want to test. For
 3. Select the desired branch to build. To have an idea about which branch to build, look at the [[repository rules|https://github.com/CompendiumNG/CompendiumNG/wiki/Repository-Rules]]
 3. Unpack the sources to a folder, like `C:\workspace\CompendiumNG-parent`. If you see pom.xml use maven, if you see build.gradle use gradle. 
 
-# 3. Run Gradle
+## 3. Run Gradle
 1. Open a command prompt and move to the sources folder e.g. `cd C:\workspace\CompendiumNG-parent`. 
 2. Issue `gradle`
 3. Check that the message BUILD SUCCESS appears in the log of Gradle (it will take few minutes)
 4. You find the JAR of CompendiumNG installer in `C:\workspace\CompendiumNG-parent\build`. Simply look for the file that ends in _-installer.jar_. Double click should start the installer, otherwise right click and select 'Open With Java Runtime'. For more detailed instructions on how to install the application using the installer look at our page for the CompendiumNG installer
 
-# 3. Run Maven
+## 4. Run Maven
 1. Open a command prompt and move to the sources folder e.g. `cd C:\workspace\CompendiumNG-parent`. 
 2. Issue `mvn clean package`
 3. Check that the message BUILD SUCCESS appears in the log of Maven (it will take few minutes)
