@@ -7,11 +7,11 @@ This page collects changes made to CompendiumNG as part of the 2.1.2 development
 **The changes in detail:** 
 * **Panning and zooming standardized** - CNG now allows panning and zooming according to the standart used by other canvas based software. That is: mousewheel: scrolles vertically; SHIFT + mousewheel: scrolles horizontally; CTRL + mousewheel: zoom. This should enable full roller mouse support. 
 * **Icon set back to default** - CNG is now again by default using the colorized icon set well known from version 2.0 beta.
-* **Imrpoved Search** - It is now possible to search using '*' as a wildcard in searches. Therefore it is now possible to search for content including the percent (%) character.
+* **Improved Search** - It is now possible to search using '*' as a wildcard in searches. Therefore it is now possible to search for content including the percent (%) character.
 
 
 ## From a development / technical perspective
-* **No big changes** - So far no major changes have been made regarding the underlying development infrastructure of CNG as part of this release.
+* **building with gradle** - from 2.1.2 build will be done with gradle (http://www.gradle.org)
 
 # Bug fixes
 
