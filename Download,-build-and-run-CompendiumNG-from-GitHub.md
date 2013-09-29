@@ -1,6 +1,7 @@
 You can continuously follow the latest developments of CompendiumNG by installing it directly from GitHub. This includes timely access to new features and bug fixes. However, be warned if you do this you are  testing a non released version!
 
-#### Current status of development branch (continuously updated through Cloudbees): [![Build Status](https://compendium-ng.ci.cloudbees.com/job/CompendiumNG-gradle/badge/icon)](https://compendium-ng.ci.cloudbees.com/job/CompendiumNG-gradle/)
+#### Current status of development branch 
+(continuously updated through Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/buildStatus/icon?job=cng-gradle)](https://compendium-ng.ci.cloudbees.com/job/cng-gradle/)
 
 #### List of change in the latest development branch: [[List of Changes in 2.1.2]]
 
