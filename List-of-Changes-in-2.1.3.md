@@ -1,5 +1,7 @@
 This page collects changes made to CompendiumNG as part of the ~~2.1.2~~ 2.1.3 development. In other words everything listed here differs between CompendiumNG 2.1.1 and CompendiumNG ~~2.1.2~~ 2.1.3.
 
+note: there was a bug with version 2.1.1 that it identified itself as version 2.1.2. In order to avoid confusion version 2.1.2 was skipped and never released. Next version after 2.1.1 is 2.1.3. If someone refers to version 2.1.2 then he/she probably means version 2.1.1 that was mistakenly marked as v 2.1.2.
+
 # Improvements 
 ## From a user perspective
 <a more verbose summary, that can be used for the relaease note should be added here>
