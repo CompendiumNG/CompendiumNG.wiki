@@ -1,4 +1,4 @@
-This page collects changes made to CompendiumNG as part of the 2.1.2 development. In other words everything listed here differs between CompendiumNG 2.1.1 and CompendiumNG 2.1.2.
+This page collects changes made to CompendiumNG as part of the ~~2.1.2~~ 2.1.3 development. In other words everything listed here differs between CompendiumNG 2.1.1 and CompendiumNG ~~2.1.2~~ 2.1.3.
 
 # Improvements 
 ## From a user perspective
@@ -8,10 +8,12 @@ This page collects changes made to CompendiumNG as part of the 2.1.2 development
 * **Panning and zooming standardized** - CNG now allows panning and zooming according to the standart used by other canvas based software. That is: mousewheel: scrolles vertically; SHIFT + mousewheel: scrolles horizontally; CTRL + mousewheel: zoom. This should enable full roller mouse support. 
 * **Icon set back to default** - CNG is now again by default using the colorized icon set well known from version 2.0 beta.
 * **Improved Search** - It is now possible to search using '*' as a wildcard in searches. Therefore it is now possible to search for content including the percent (%) character.
+* ** CompendiumNG now automatically creates configuration if user who is running it doesn't have one in his/her home directory or if it is not found in the installation path under compendiumng_config directory
+* ** image cache was implemented for nodes icons and user interface images. This should speed up work with big maps. 
 
 
 ## From a development / technical perspective
-* **building with gradle** - from 2.1.2 build will be done with gradle (http://www.gradle.org)
+* **building with gradle** - from ~~2.1.2~~ 2.1.3 build will be done with gradle (http://www.gradle.org)
 
 # Bug fixes
 
@@ -19,7 +21,7 @@ This page collects changes made to CompendiumNG as part of the 2.1.2 development
 * **Arrange Function** - The arrange function for nodes now works correctly.
 * **Web Outline Export** - Web outline export is now working again as desired.
 
-**There is also [[a list of all changes done in 2.1.2 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
+**There is also [[a list of all changes done in ~~2.1.2~~ 2.1.3 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
 
 # Discontinued features
 * **Nothing** - No major (or minor) features of CNG were removed as part of this release.
