@@ -26,4 +26,5 @@ note: there was a bug with version 2.1.1 that it identified itself as version 2.
 **There is also [[a list of all changes done in 2.1.3 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
 
 # Discontinued features
-* **Nothing** - No major (or minor) features of CNG were removed as part of this release.
+* **java** - Java v 6 is not supported anymore. In order to run CompendiumNG v 2.1.3 and later you must install java 7.  
+
