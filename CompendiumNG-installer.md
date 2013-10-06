@@ -1,3 +1,9 @@
+## notes valid for version 2.1.3 and later:
+  1. installer now doesn't copy/write anything into users home directory except for point 2 
+  2. installer writes default configuration files into the installation path. They are used during CompendiumNG start if user still doesn't have own configuration.
+  3. if you don't override configuration directory then CompendiumNG searches for it in install path and if can't find it there it searches for one in you home directory. This support portable way of running CompendiumNG
+  4. when application image is being loaded then CompendiumNG check if it has legacy location (System/Image...) and remaps it so except for warning in log you will not notice it and images should be loaded correctly. 
+
 ## notes
 * This applies to CompendiumNG installer which is available from version 2.1.0 (M1) appx. from Feb-18-2013.
 
