@@ -10,8 +10,8 @@ note: there was a bug with version 2.1.1 that it identified itself as version 2.
 * **Panning and zooming standardized** - CNG now allows panning and zooming according to the standart used by other canvas based software. That is: mousewheel: scrolles vertically; SHIFT + mousewheel: scrolles horizontally; CTRL + mousewheel: zoom. This should enable full roller mouse support. 
 * **Icon set back to default** - CNG is now again by default using the colorized icon set well known from version 2.0 beta.
 * **Improved Search** - It is now possible to search using '*' as a wildcard in searches. Therefore it is now possible to search for content including the percent (%) character.
-* ** CompendiumNG now automatically creates configuration if user who is running it doesn't have one in his/her home directory or if it is not found in the installation path under compendiumng_config directory
-* ** image cache was implemented for nodes icons and user interface images. This should speed up work with big maps. 
+* ** CompendiumNG** now automatically creates configuration if user who is running it doesn't have one in his/her home directory or if it is not found in the installation path under compendiumng_config directory
+* **image cache** was implemented for nodes icons, stencils and user interface images. This should speed up work with big maps. 
 
 
 ## From a development / technical perspective
