@@ -1,7 +1,7 @@
 _The following steps were tried on Windows 7 32 bit_
 
 # 0. Gradle Wrapper
-## From version 2.1.3 in order to build CNG issue just this one command 
+## From version 2.1.4 in order to build CNG issue just this one command 
 1. bash gradlew (on Linux,Mac)
 or
 2. gradlew.bat (on Windows)
