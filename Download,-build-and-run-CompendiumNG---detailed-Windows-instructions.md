@@ -1,5 +1,11 @@
 _The following steps were tried on Windows 7 32 bit_
 
+# 0. Graddle Wrapper
+From version 2.1.3 in order to build CNG issue just this one command
+bash gradlew (on linux,mac)
+or
+gradlew.bat (on Windows)
+
 # 1. Get the required tools
 To build CompendiumNG you have to install ~~Maven~~ Gradle and JDK (version 7 is recommended). Setting environment variables is necessary to make the tool-chain work. ~~Maven~~ Gradle needs to know where the JDK is.
 <del>
