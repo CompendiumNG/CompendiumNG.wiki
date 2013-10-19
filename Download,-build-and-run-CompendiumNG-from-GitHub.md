@@ -3,7 +3,7 @@ You can continuously follow the latest developments of CompendiumNG by installin
 #### Current status of development branch 
 (continuously updated through Cloudbees: [![Build Status](https://compendium-ng.ci.cloudbees.com/buildStatus/icon?job=cng-gradle)](https://compendium-ng.ci.cloudbees.com/job/cng-gradle/)
 
-#### List of change in the latest development branch: [[List of Changes in 2.1.2]]
+#### List of change in the latest development branch: [[List of Changes in 2.1.3]]
 
 ## I. Install required software
 Before you can install CompendiumNG from GitHub you need to install the following software on your machine. To download and for instructions on them simply follow these links. If you are running Linux these may already be installed or generally should be available through your package manager. You can also find [[more detailed instructions for Windows|Download, build and run CompendiumNG - detailed windows instructions]] here.
