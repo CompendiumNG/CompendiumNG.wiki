@@ -17,7 +17,7 @@ To build CompendiumNG you have to install ~~Maven~~ Gradle and JDK (version 7 is
 </del>
 
 ## Gradle
-1. Download [Gradle (Binary zip)] (http://maven.apache.org/downloads) - currently v 1.6
+1. Download [Gradle (Binary zip)] (http://www.gradle.org/downloads) - currently v 1.9
 2. Unpack the ZIP into a folder, such as `C:\app\gradle
 3. Put `C:\app\gradle\bin` in your PATH environment variable. See section "Remark" for details
 4. Open a command prompt and issue `gradle -version`: check that a message like _'gradle' is not recognized as an internal or external command, operable program or batch file_ does not appear. 
