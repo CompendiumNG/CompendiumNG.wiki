@@ -15,7 +15,7 @@ note: there was a bug with version 2.1.1 that it identified itself as version 2.
 
 
 ## From a development / technical perspective
-* **building with gradle** - from ~~2.1.2~~ 2.1.3 build will be done with gradle (http://www.gradle.org)
+* **building with gradle** - from 2.1.4 build will be done with gradle (http://www.gradle.org)
 
 # Bug fixes
 
@@ -23,8 +23,8 @@ note: there was a bug with version 2.1.1 that it identified itself as version 2.
 * **Arrange Function** - The arrange function for nodes now works correctly.
 * **Web Outline Export** - Web outline export is now working again as desired.
 
-**There is also [[a list of all changes done in 2.1.3 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
+**There is also [[a list of all changes done in 2.1.4 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=8&page=1&state=closed ]].**
 
 # Discontinued features
-* **java** - Java v 6 is not supported anymore. In order to run CompendiumNG v 2.1.3 and later you must install java 7.  
+* **java** - Java v 6 is not supported anymore. In order to run CompendiumNG v 2.1.4 and later you must install java 7.  
 
