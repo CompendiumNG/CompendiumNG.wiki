@@ -15,8 +15,8 @@ note: there was a bug with version 2.1.1 that it identified itself as version 2.
 # Bug fixes
 * **xxx
 
-**There is also [[a list of all changes done in 2.1.5 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=9&page=1&state=closed ]].**
+**There is also [[a list of all changes done in 2.1.5 in our issue system | https://github.com/CompendiumNG/CompendiumNG/issues?milestone=10&page=1&state=closed ]].**
 
 # Discontinued features
-* **java** - Java v 6 is not supported anymore. In order to run CompendiumNG v 2.1.4 and later you must install java 7.  
+* **java** - Java v 6 is not supported anymore. In order to run CompendiumNG v 2.1.4 and later you must install java 7.  Update 51 or newer is recommended.
 
