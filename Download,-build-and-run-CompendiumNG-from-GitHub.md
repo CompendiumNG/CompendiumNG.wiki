@@ -10,7 +10,7 @@ Before you can install CompendiumNG from GitHub you need to install the followin
 
 * [Java Development Kit] (http://www.oracle.com/technetwork/java/javase/downloads/index.html) _(*1)_
 * ~~[maven](http://maven.apache.org/download.html)~~ _(*2)_
-* [gradle](http://www.gradle.org) - from version from 2.1.2
+* [gradle](http://www.gradle.org) - (used from version from CNG v2.1.2)
 * [git](http://git-scm.com/downloads) _(*3)_
 
 **Notes:**
