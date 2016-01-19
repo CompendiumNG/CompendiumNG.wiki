@@ -20,7 +20,7 @@ _(*3) git:_ If you are new to git and want to get started working on the source 
 
 
 ## II. Getting and building the source
-If you have the above prerequisites installed you can download and build the code as follows. Please note that you have to replace _'XXX'_ with the branch you want to test. For instance if you want to build and test the the branch 2.1.2 branch replace 'XXX' with '2.1.2'.
+If you have the above prerequisites installed you can download and build the code as follows. Please note that you have to replace _'XXX'_ with the branch you want to test. For instance if you want to build and test the the current development branch 2.1.5  replace 'XXX' with '2.1.5'.
 
 * get the code: `git clone -b XXX https://github.com/CompendiumNG/CompendiumNG.git`
 * switch into the CompendiumNG directory that was just created
