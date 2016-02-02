@@ -13,7 +13,7 @@ Before you can install CompendiumNG from GitHub you need to install the followin
 * [git](http://git-scm.com/downloads) _(*3)_
 
 **Notes:**
-_(*1) jdk:_ If you only like to test the development version regular 'Java' will be fine. _Windows:_ You may have to set the environment variable 'JAVA_HOME' as described [here] (https://confluence.atlassian.com/display/CONF26/Set+JAVA_HOME+variable+in+Windows); Linux: CNG will not compile with openJDK, you need regular Java.
+_(*1) jdk:_ If you only like to test the development version regular 'Java' will be fine. _Windows:_ You may have to set the environment variable 'JAVA_HOME' as described [here] (https://confluence.atlassian.com/display/CONF26/Set+JAVA_HOME+variable+in+Windows); Linux: CNG will not compile with openJDK, you need regular Java. If you are using Ubunu, LinuxMint or another Debian based distribution you may want to [install Java via PPA](http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html).
 _(*2) gradle:_ You don't actually need to install gradle as the CNG source on Github comes with the Gradle wrapper which will take care of installing and setting up gradle.
 _(*3) git:_ If you are new to git and want to get started working on the source code [this article](http://sirupsen.com/starting-with-git/) introduces the basics of git.
 
