@@ -1,8 +1,9 @@
 # Welcome to the CompendiumNG development Wiki 
-This wiki contains material regarding the development of CompendiumNG (short CNG). If you are a current user or if you are interested in downloading and using CompendiumNG please visit our website [CompendiumNG.org] (http://compendiumng.org)
+This wiki contains material regarding the development of CompendiumNG (short CNG). If you are a current user or if you are interested in downloading and using CompendiumNG please browse this wiki for any information. If you find that something is missing please create a page or lodge a ticket in Github.
 
 ## There are several development relevant resources:
 * If you like to learn how to [[download and run the current development version|Download, build and run CompendiumNG from GitHub]] please look here for more detailed instructions.
+* You can also download a binary of the development version [here from Couldbees](https://compendium-ng.ci.cloudbees.com/job/cng-gradle/lastBuild/).
 * If you like to [[become involved in the development|Development]] please look here.
 
 ###About CompendiumNG
