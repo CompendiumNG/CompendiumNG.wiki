@@ -2,13 +2,16 @@
 
 When working on several different topics using Compendium you might get to the point when it's hard to remember where you stopped last time. Of course it is possible to search for nodes changed during the last day. But you would not get them sorted by modification time. Or you might not know which date you used Compendium(NG) last time.  
 This automatic map solves the problem. Its icon shows a list of the titles of nodes that were edited before the last start of Compendium:  
+
 ![Automap recently changed nodes](https://gist.github.com/mike223/2a7ffa9320c9fb5ad4b01ee123fe17b6/raw/217d46aaf27fb328d070d12f478d3bc4087e1d50/Bildschirmfoto%2520-%2520Zuletzt%2520ge%25C3%25A4nderte%2520Nodes%2520-%2520geschwaerzt%2520mit%2520Textbild.png)  
 (Some node titles blurred)
 
 The icon gives you a first overview of the nodes you were working on. If you open the automatic map you see the nodes themself. You can view the detail text, see icons or jump to other maps the nodes are in:  
+
 ![In automap of recently changed nodes](https://gist.github.com/mike223/2a7ffa9320c9fb5ad4b01ee123fe17b6/raw/47c59adc8fe13804317524489ab6ec98426f457e/Bildschirmfoto%2520-%2520Zuletzt%2520ge%25C3%25A4nderte%2520Nodes%2520-%2520geschwaerzt.png)
 
 The automatic creation of the icon and the copying of the nodes is done by several shell scripts. Which scripts to start for an automatic node can be changed at the second page of its detail text:  
+
 ![Autonode details](https://gist.github.com/mike223/2a7ffa9320c9fb5ad4b01ee123fe17b6/raw/669c66c9f88f2e83eaf37ff23ca1829c085df295/Bildschirmfoto%2520-%2520Zuletzt%2520ge%25C3%25A4nderte%2520Nodes-Detailtext%2520geschw%25C3%25A4rzt.jpg)  
 
 For the autonode above the following text ist there:  
