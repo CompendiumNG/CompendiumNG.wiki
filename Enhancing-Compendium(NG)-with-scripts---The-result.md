@@ -1,6 +1,6 @@
 (This is not a standard feature of Compendium(NG) but can be added to it with some knowledge of MySQL and Bash.)
 
-When working on several different topics using Compendium you might get to the point when it's hard to remember where you stopped last time. Of course it is possible to search for nodes changed during the last day. But you would not get them sorted by modification time. Or you might not know which date you used Compendium(NG) last time.  
+When working a lot with Compendium you might get to the point when it's hard to remember where you stopped last time. Of course it is possible to search for nodes changed during the last day. But you would not get them sorted by modification time. Or you might not know which date you used Compendium(NG) last.  
 This automatic map solves the problem. Its icon shows a list of the titles of nodes that were edited before the last start of Compendium:  
 
 ![Automap recently changed nodes](https://gist.github.com/mike223/2a7ffa9320c9fb5ad4b01ee123fe17b6/raw/217d46aaf27fb328d070d12f478d3bc4087e1d50/Bildschirmfoto%2520-%2520Zuletzt%2520ge%25C3%25A4nderte%2520Nodes%2520-%2520geschwaerzt%2520mit%2520Textbild.png)  
@@ -14,7 +14,7 @@ The automatic creation of the icon and the copying of the nodes is done by sever
 
 ![Autonode details](https://gist.github.com/mike223/2a7ffa9320c9fb5ad4b01ee123fe17b6/raw/669c66c9f88f2e83eaf37ff23ca1829c085df295/Bildschirmfoto%2520-%2520Zuletzt%2520ge%25C3%25A4nderte%2520Nodes-Detailtext%2520geschw%25C3%25A4rzt.jpg)  
 
-For the autonode above the following text ist there:  
+For the autonode above the following commands are used:  
 
 `    #skriptstart`  
 `    mysql-befehl.1.sh "select NodeID from Node where CurrentStatus = 0 order by ModificationDate desc limit 30;" |NodeIDs_in_Map_kopieren_7.sh |NodeID_zu_Label.sh |head -n30 |symbol_erstellen_1.sh`  
