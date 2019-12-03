@@ -3,7 +3,7 @@ This wiki contains material regarding the development of CompendiumNG ("CNG" for
 
 ## There are several relevant development resources:
 * If you would like to learn how to [[download and run the current development version|Download, build and run CompendiumNG from GitHub]] please look here for more detailed instructions.
-* You can also download a binary of the development version [here from Cloudbees](https://compendium-ng.ci.cloudbees.com/job/cng-gradle/lastBuild/).
+* You can also download a binary of an older installer from this source (https://www.unifind.de/skb/files/CompendiumNG-installer.jar).
 * If you would like to [[become involved in the development|Development]] please look here.
 
 ### About CompendiumNG
